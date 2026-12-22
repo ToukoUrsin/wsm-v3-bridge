@@ -1,0 +1,7 @@
+B1     f025 55.28  f05 84.91  held-back patches 71.89  held fibre off 22.90  steps 10000
+B2     f025 54.68  f05 84.59  held-back patches 71.39  held fibre off 22.78  steps 10000
+W1     f025 55.37  f05 84.98  held-back patches 72.06  held fibre off 20.98  steps 10000
+W2     f025 55.31  f05 85.20  held-back patches 71.90  held fibre off 22.54  steps 10000
+C2_W1  f025 55.53  f05 85.13  held-back patches not run  held fibre off 21.25  steps 10000
+C2_W2  f025 55.23  f05 85.18  held-back patches not run  held fibre off 21.70  steps 10000
+settings changed, B to C2: {'dense_spacing_mode': ('grad_mag', 'winding_model'), 'shell_min_confidence': (None, 0.0), 'loss_weight_dense_spacing': (0.0, 12.0), 'input_use_winding_inference': (False, True)}

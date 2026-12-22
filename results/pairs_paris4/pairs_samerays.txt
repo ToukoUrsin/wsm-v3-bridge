@@ -1,0 +1,14 @@
+published rays 1147551 crossings 22706484
+v3_same_rays rays 1130932 crossings 18827860
+pairs 1919 collections 254
+covered by this store              published    right 1498/1588 = 0.9433  95% [0.9298, 0.9560]
+all pairs, not covered = wrong     published    right 1498/1919 = 0.7806  95% [0.7496, 0.8102]
+covered by this store              v3_same_rays right 1588/1683 = 0.9436  95% [0.9309, 0.9561]
+all pairs, not covered = wrong     v3_same_rays right 1588/1919 = 0.8275  95% [0.8017, 0.8515]
+both [v3_same_rays vs published]   published    right 1459/1542 = 0.9462  95% [0.9326, 0.9590]
+both [v3_same_rays vs published]   v3_same_rays right 1461/1542 = 0.9475  95% [0.9346, 0.9593]
+both, z > 12630 [v3_same_rays vs published] published    right 569/597 = 0.9531  95% [0.9335, 0.9703]
+both, z > 12630 [v3_same_rays vs published] v3_same_rays right 575/597 = 0.9631  95% [0.9434, 0.9808]
+both, z <= 12630 [v3_same_rays vs published] published    right 890/945 = 0.9418  95% [0.9221, 0.9595]
+both, z <= 12630 [v3_same_rays vs published] v3_same_rays right 886/945 = 0.9376  95% [0.9199, 0.9538]
+difference v3_same_rays - published: +0.0013  95% [-0.0120, +0.0144]; only published right 51, only v3_same_rays right 53

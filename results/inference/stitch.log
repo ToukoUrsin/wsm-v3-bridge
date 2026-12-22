@@ -1,0 +1,24 @@
+11358 tiles 14616 16656
+[Stage2 read] band 1/4 z2_edges=24,108 raw_edges=24,552 (248.3s)
+[Stage2 read] band 2/4 z2_edges=54,575 raw_edges=55,561 (271.2s)
+[Stage2 read] band 3/4 z2_edges=85,825 raw_edges=87,429 (285.8s)
+[Stage2 read] band 4/4 z2_edges=125,300 raw_edges=127,722 (342.1s)
+[Stage2 umbilicus] Helmholtz 3D curve estimated across 13 Z-slabs
+[Stage2 sync] tiles=11358 pairs=133156 z2_edges=125300 frust=958 | off_edges=124231 int_snap=110541 locked=10924 med_res=0.2509 p95=1.7156 | c_global=+0.0021 circ_R=0.2256 (360.5s)
+0.2255967463336414 {'edges': 124231, 'supported_tiles': 11187, 'branch_cut_omitted': 1538, 'frustrated_omitted': 1953, 'int_snapped_edges': 110541, 'ridge_locked_tiles': 10924, 'edge_residual_median_abs': 0.2509474955153177, 'edge_residual_p95_abs': 1.7155944340249754}
+[Stage3 phase half-res parallel] 1/8 z-bands done (chunks=0 | 0.1s)
+[Stage3 phase half-res parallel] 2/8 z-bands done (chunks=0 | 0.1s)
+[Stage3 phase half-res parallel] 3/8 z-bands done (chunks=0 | 0.1s)
+[Stage3 phase half-res parallel] 4/8 z-bands done (chunks=0 | 0.1s)
+[Stage3 phase half-res parallel] 5/8 z-bands done (chunks=0 | 0.1s)
+[Stage3 phase half-res parallel] 6/8 z-bands done (chunks=0 | 0.1s)
+[Stage3 phase half-res parallel] 7/8 z-bands done (chunks=350 | 14.1s)
+[Stage3 phase half-res parallel] 8/8 z-bands done (chunks=3,314 | 233.9s)
+{'direct_chunks': 3314, 'merged_chunks': 0, 'elapsed_s': 234.47415351867676} STITCH_DONE
+{
+  "path": "/scratch/store_p4_stitched",
+  "num_rays": 201356,
+  "num_crossings": 4787496,
+  "fingerprint": "2a78120bed23ea0f7e4ccf17113765c0b2f3fe83c82158951534d9f79b58a2dc"
+}
+SLAB_DONE

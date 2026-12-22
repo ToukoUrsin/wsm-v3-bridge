@@ -1,0 +1,25 @@
+== PHercParis4 z 4000-17000
+shell_min_confidence 0.25: 19.5% of relative pairs used
+shell_min_confidence 0.25: 23.1% of adjacent pairs used
+shell_min_confidence 0.0: 99.3% of relative pairs used
+shell_min_confidence 0.0: 99.4% of adjacent pairs used
+== PHerc0332 z 1600-4700
+shell_min_confidence 0.25: 33.2% of relative pairs used
+shell_min_confidence 0.25: 41.4% of adjacent pairs used
+shell_min_confidence 0.0: 99.3% of relative pairs used
+shell_min_confidence 0.0: 99.7% of adjacent pairs used
+== PHerc0358 z 6000-7000
+shell_min_confidence 0.25: 99.8% of relative pairs used
+shell_min_confidence 0.25: 99.9% of adjacent pairs used
+shell_min_confidence 0.0: 99.8% of relative pairs used
+shell_min_confidence 0.0: 99.9% of adjacent pairs used
+== PHerc1447 z 12000-13000
+shell_min_confidence 0.25: 99.8% of relative pairs used
+shell_min_confidence 0.25: 99.9% of adjacent pairs used
+shell_min_confidence 0.0: 99.8% of relative pairs used
+shell_min_confidence 0.0: 99.9% of adjacent pairs used
+== PHerc0125 z 10000-11000
+shell_min_confidence 0.25: 99.9% of relative pairs used
+shell_min_confidence 0.25: 99.9% of adjacent pairs used
+shell_min_confidence 0.0: 99.8% of relative pairs used
+shell_min_confidence 0.0: 99.9% of adjacent pairs used

@@ -1,0 +1,21 @@
+64724 tiles in (6300, 0, 0, 17500, 8174, 8174), 218 to do
+[gpu 0] finished 0 tiles in 13 s
+tile signs: {'edges': 181993, 'frustrated': 1060, 'frustrated_frac': 0.005824399839554268}
+TILES_DONE p4
+Tue Dec 22 12:10:38 UTC 2026
+{
+  "path": "/scratch/store_p4_samerays",
+  "num_rays": 1130932,
+  "num_crossings": 18827860,
+  "fingerprint": "43a55e1db1697ef0c340a511b9f2aaaa648042c5cd69f10a0a9b5de084aaa8e4"
+}
+Tue Dec 22 12:16:43 UTC 2026
+{
+  "path": "/scratch/store_p4_own",
+  "num_rays": 765940,
+  "num_crossings": 12542171,
+  "fingerprint": "0bd04b7275f5398b1ee19f1525009e1c9b997140ff019ccc766003782b4b328e"
+}
+Tue Dec 22 12:23:42 UTC 2026
+{"broken": 1084, "unclear": 488, "ACW": 25, "CW": 195}
+EXPORT_DONE

@@ -1,0 +1,13 @@
+mesh w058: grid (229, 404), turns spanned 1.19, cell edge 20.7 voxels, sense 1.0
+mesh w060: grid (231, 420), turns spanned 1.16, cell edge 20.6 voxels, sense 1.0
+mesh w062: grid (238, 438), turns spanned 1.15, cell edge 20.2 voxels, sense 1.0
+mesh points 8055576
+== v3_1447: rays near mesh 85813, used 80000, pairs of consecutive hits 30089
+  w58->w60: want +2, right 0.7805 of 14770, median 1.84; counts {-2: 1, -1: 1, 0: 61, 1: 2811, 2: 11528, 3: 362, 4: 6}
+  w58->w62: want +4, right 0.1053 of 19, median 2.11; counts {0: 2, 1: 5, 2: 5, 3: 3, 4: 2, 5: 2}
+  w60->w62: want +2, right 0.7380 of 15257, median 1.84; counts {-3: 3, -2: 4, -1: 4, 0: 98, 1: 3216, 2: 11260, 3: 633, 4: 35, 5: 4}
+pairs 30027, mean phase of the mesh -0.00 turns, concentration 0.29; all pairs right 0.7589
+  both within 0.1: 3978 pairs (13%), right 0.9311 {-3: 1, -2: 1, 1: 226, 2: 3704, 3: 44, 5: 2}
+  both within 0.15: 7586 pairs (25%), right 0.9233 {-3: 2, -2: 1, 0: 1, 1: 492, 2: 7004, 3: 83, 4: 1, 5: 2}
+  both within 0.2: 11129 pairs (37%), right 0.9121 {-3: 2, -2: 1, 0: 5, 1: 826, 2: 10151, 3: 139, 4: 3, 5: 2}
+  both within 0.25: 14285 pairs (48%), right 0.8953 {-3: 2, -2: 1, 0: 16, 1: 1260, 2: 12789, 3: 211, 4: 4, 5: 2}

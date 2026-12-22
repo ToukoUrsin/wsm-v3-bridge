@@ -1,0 +1,26 @@
+== sense
+{"broken": 1400, "unclear": 290, "ACW": 79, "CW": 23}
+using ACW
+== export
+{
+  "path": "/scratch/packs/PHerc1447/winding_inference",
+  "num_rays": 513987,
+  "num_crossings": 6834454,
+  "fingerprint": "f36478e698f4becc3017af3d11da8c5fcc2eed9a2467555d0673040390a18625"
+}
+== pack
+{"shell_rows": 5352, "shell_valid": 0.9726903753529315, "z": [1656.0, 23060.0]}
+PHerc1447.lasagna.json
+PHerc1447_grad_mag.ome.zarr
+PHerc1447_nx.ome.zarr
+PHerc1447_ny.ome.zarr
+18G	/scratch/packs/PHerc1447/lasagna
+== loader, verify on
+LOADED {'artifact_type': 'winding_inference_crossings', 'format_version': 1, 'fingerprint': 'f36478e698f4becc3017af3d11da8c5fcc2eed9a2467555d0673040390a18625', 'num_rays': 513987, 'num_crossings': 6834454} inward rays flipped by the loader 0
+== default fit
+loaded winding inference: 513,987 rays (29,976 intersect z-range [12000, 13000)), 6,834,454 crossings, 0 inward rays flipped
+shell polar table: 1321 z bins x 720 theta bins, 238320/951120 occupied (25.1%)
+step 0: loss = 323.1, umbilicus = 3.9, sym_dirichlet = 0.8, dense_normals = 24.9, dense_spacing_winding_model_relative = 12.4, dense_spacing_winding_model_density = 1.3, min_spacing = 0.0, shell_outer = 279.8
+step 200: loss = 70.0, umbilicus = 0.0, sym_dirichlet = 1.5, dense_normals = 11.7, dense_spacing_winding_model_relative = 5.8, dense_spacing_winding_model_density = 1.0, min_spacing = 0.0, shell_outer = 50.0
+EXIT 0
+FINISHED PHerc1447

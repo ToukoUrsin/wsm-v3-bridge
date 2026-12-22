@@ -1,0 +1,19 @@
+v3 rays 1130932 matched to a published ray 1130932
+radius | rays | sheets counted by v3 per published winding (median, mean) | single steps equal | published spacing, voxels
+    0-  400    7447  1.00 0.99  0.987  16.3
+  400-  800   25032  0.98 0.95  0.979  13.8
+  800- 1200   36785  0.98 0.96  0.978  12.8
+ 1200- 1600   40355  1.05 1.05  0.940  13.7
+ 1600- 2000   37723  1.17 1.16  0.866  15.2
+ 2000- 2400   26938  1.26 1.25  0.765  16.4
+ 2400- 2800   10084  1.26 1.26  0.730  15.9
+ 2800- 3200    1385  1.27 1.27  0.714  15.9
+all 185749 1.073 single steps equal 0.901
+human pairs by distance from the umbilicus (voxels)
+pairs_samerays 0 1200 pairs 977 groups 116 published 0.965 v3 0.961 | disagree 40 : published right 22 v3 right 18
+pairs_samerays 1200 1600 pairs 291 groups 74 published 0.921 v3 0.924 | disagree 31 : published right 15 v3 right 16
+pairs_samerays 1600 9999 pairs 274 groups 74 published 0.905 v3 0.923 | disagree 35 : published right 14 v3 right 19
+pairs_ownrays 0 1200 pairs 834 groups 110 published 0.97 v3 0.958 | disagree 48 : published right 29 v3 right 19
+pairs_ownrays 1200 1600 pairs 226 groups 67 published 0.92 v3 0.916 | disagree 29 : published right 15 v3 right 14
+pairs_ownrays 1600 9999 pairs 237 groups 68 published 0.903 v3 0.92 | disagree 35 : published right 15 v3 right 19
+share of sampled rays beyond 1600 voxels 0.41 single steps equal there 0.81

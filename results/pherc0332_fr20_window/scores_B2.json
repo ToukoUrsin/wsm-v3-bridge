@@ -1,0 +1,4567 @@
+{
+ "run": "/scratch/fr/B2/D/out/2026-12-22_PHerc0332_slice-1600-4700_89998-patch_Hx_W_B_s2_10000",
+ "checkpoint_sha256": "0ac0df81f4b1a2d3b1320c09d5ce6a7bb1c796195f7ebce0f58d179fc7fce9fd",
+ "model_state_sha256": "5208e8ec3c304d4246d6788a1b9307fa4ee86c6a0344d6a95684ee5554b8b5b8",
+ "completed_steps": 10000,
+ "z_begin": 1600,
+ "z_end": 4700,
+ "manifest_hash": null,
+ "slice": {
+  "lines_dir": "/scratch/0332/20251211183505/slice_lines/PHerc0332_vcslices.volpkg.json",
+  "step": 8,
+  "min_points": 200,
+  "windows": {
+   "all": {
+    "z": [
+     -1000000000.0,
+     1000000000.0
+    ],
+    "per_line": [
+     {
+      "seq": "001001",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3057,
+      "off_model": 22,
+      "n025": 1358,
+      "n05": 2271,
+      "jumps": 4
+     },
+     {
+      "seq": "001002",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1529,
+      "n05": 2482,
+      "jumps": 4
+     },
+     {
+      "seq": "001003",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1602,
+      "n05": 2544,
+      "jumps": 6
+     },
+     {
+      "seq": "001004",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1697,
+      "n05": 2664,
+      "jumps": 4
+     },
+     {
+      "seq": "001005",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1624,
+      "n05": 2472,
+      "jumps": 8
+     },
+     {
+      "seq": "001006",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1502,
+      "n05": 2355,
+      "jumps": 7
+     },
+     {
+      "seq": "001007",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1572,
+      "n05": 2457,
+      "jumps": 2
+     },
+     {
+      "seq": "001008",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1712,
+      "n05": 2657,
+      "jumps": 1
+     },
+     {
+      "seq": "001009",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1719,
+      "n05": 2613,
+      "jumps": 1
+     },
+     {
+      "seq": "001010",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1562,
+      "n05": 2474,
+      "jumps": 8
+     },
+     {
+      "seq": "001011",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1682,
+      "n05": 2594,
+      "jumps": 1
+     },
+     {
+      "seq": "001012",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1880,
+      "n05": 2752,
+      "jumps": 2
+     },
+     {
+      "seq": "001013",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1792,
+      "n05": 2745,
+      "jumps": 4
+     },
+     {
+      "seq": "001014",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1868,
+      "n05": 2808,
+      "jumps": 2
+     },
+     {
+      "seq": "001015",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3075,
+      "off_model": 4,
+      "n025": 1759,
+      "n05": 2688,
+      "jumps": 2
+     },
+     {
+      "seq": "001016",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3075,
+      "off_model": 4,
+      "n025": 1757,
+      "n05": 2703,
+      "jumps": 5
+     },
+     {
+      "seq": "001017",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1767,
+      "n05": 2661,
+      "jumps": 5
+     },
+     {
+      "seq": "001018",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1631,
+      "n05": 2565,
+      "jumps": 13
+     },
+     {
+      "seq": "001019",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1656,
+      "n05": 2570,
+      "jumps": 4
+     },
+     {
+      "seq": "001020",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1798,
+      "n05": 2633,
+      "jumps": 2
+     },
+     {
+      "seq": "001021",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1609,
+      "n05": 2502,
+      "jumps": 2
+     },
+     {
+      "seq": "001022",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1400,
+      "n05": 2339,
+      "jumps": 4
+     },
+     {
+      "seq": "001023",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1351,
+      "n05": 2315,
+      "jumps": 4
+     },
+     {
+      "seq": "001024",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1604,
+      "n05": 2465,
+      "jumps": 4
+     },
+     {
+      "seq": "001025",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1580,
+      "n05": 2402,
+      "jumps": 2
+     },
+     {
+      "seq": "001026",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1787,
+      "n05": 2603,
+      "jumps": 0
+     },
+     {
+      "seq": "001027",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1660,
+      "n05": 2528,
+      "jumps": 0
+     },
+     {
+      "seq": "001028",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1707,
+      "n05": 2557,
+      "jumps": 2
+     },
+     {
+      "seq": "001029",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1500,
+      "n05": 2415,
+      "jumps": 5
+     },
+     {
+      "seq": "001030",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1683,
+      "n05": 2528,
+      "jumps": 1
+     },
+     {
+      "seq": "001031",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1607,
+      "n05": 2473,
+      "jumps": 12
+     },
+     {
+      "seq": "001032",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1366,
+      "n05": 2273,
+      "jumps": 4
+     },
+     {
+      "seq": "001033",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1481,
+      "n05": 2360,
+      "jumps": 3
+     },
+     {
+      "seq": "001034",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1393,
+      "n05": 2244,
+      "jumps": 5
+     },
+     {
+      "seq": "001035",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1529,
+      "n05": 2407,
+      "jumps": 4
+     },
+     {
+      "seq": "001036",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1438,
+      "n05": 2373,
+      "jumps": 1
+     },
+     {
+      "seq": "001037",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1626,
+      "n05": 2510,
+      "jumps": 0
+     },
+     {
+      "seq": "001038",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1681,
+      "n05": 2486,
+      "jumps": 2
+     },
+     {
+      "seq": "001039",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1768,
+      "n05": 2651,
+      "jumps": 1
+     },
+     {
+      "seq": "001040",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1620,
+      "n05": 2481,
+      "jumps": 1
+     },
+     {
+      "seq": "001041",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1582,
+      "n05": 2502,
+      "jumps": 1
+     },
+     {
+      "seq": "001042",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1577,
+      "n05": 2428,
+      "jumps": 1
+     },
+     {
+      "seq": "001043",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1652,
+      "n05": 2503,
+      "jumps": 0
+     },
+     {
+      "seq": "001044",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1719,
+      "n05": 2592,
+      "jumps": 0
+     },
+     {
+      "seq": "001045",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1706,
+      "n05": 2555,
+      "jumps": 2
+     },
+     {
+      "seq": "001046",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1617,
+      "n05": 2500,
+      "jumps": 1
+     },
+     {
+      "seq": "001047",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1585,
+      "n05": 2523,
+      "jumps": 0
+     },
+     {
+      "seq": "001048",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1802,
+      "n05": 2657,
+      "jumps": 0
+     },
+     {
+      "seq": "001049",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1619,
+      "n05": 2601,
+      "jumps": 0
+     },
+     {
+      "seq": "001050",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1721,
+      "n05": 2605,
+      "jumps": 0
+     },
+     {
+      "seq": "001051",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1739,
+      "n05": 2581,
+      "jumps": 2
+     }
+    ],
+    "lines": 51,
+    "lines_f025": 51,
+    "points": 152139,
+    "scored": 152109,
+    "outside": 0,
+    "off_model": 30,
+    "f025": 0.5468183999631843,
+    "f05": 0.8458868311539751,
+    "f025_cens": 0.5467105738830937,
+    "f05_cens": 0.8457200323388481,
+    "jumps_per_1k": 0.9795607097541894
+   },
+   "z1900_2900": {
+    "z": [
+     1900,
+     2900
+    ],
+    "per_line": [
+     {
+      "seq": "001009",
+      "points": 1430,
+      "inside": 1430,
+      "outside": 0,
+      "scored": 1430,
+      "off_model": 0,
+      "n025": 222,
+      "n05": 488,
+      "jumps": 4
+     },
+     {
+      "seq": "001010",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1562,
+      "n05": 2474,
+      "jumps": 8
+     },
+     {
+      "seq": "001011",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1682,
+      "n05": 2594,
+      "jumps": 1
+     },
+     {
+      "seq": "001012",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1880,
+      "n05": 2752,
+      "jumps": 2
+     },
+     {
+      "seq": "001013",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1792,
+      "n05": 2745,
+      "jumps": 4
+     },
+     {
+      "seq": "001014",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1868,
+      "n05": 2808,
+      "jumps": 2
+     },
+     {
+      "seq": "001015",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3075,
+      "off_model": 4,
+      "n025": 1759,
+      "n05": 2688,
+      "jumps": 2
+     },
+     {
+      "seq": "001016",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3075,
+      "off_model": 4,
+      "n025": 1757,
+      "n05": 2703,
+      "jumps": 5
+     },
+     {
+      "seq": "001017",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1767,
+      "n05": 2661,
+      "jumps": 5
+     },
+     {
+      "seq": "001018",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1631,
+      "n05": 2565,
+      "jumps": 13
+     },
+     {
+      "seq": "001019",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1656,
+      "n05": 2570,
+      "jumps": 4
+     },
+     {
+      "seq": "001020",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1798,
+      "n05": 2633,
+      "jumps": 2
+     },
+     {
+      "seq": "001021",
+      "points": 2027,
+      "inside": 2027,
+      "outside": 0,
+      "scored": 2027,
+      "off_model": 0,
+      "n025": 1058,
+      "n05": 1632,
+      "jumps": 1
+     },
+     {
+      "seq": "001047",
+      "points": 1375,
+      "inside": 1375,
+      "outside": 0,
+      "scored": 1375,
+      "off_model": 0,
+      "n025": 282,
+      "n05": 493,
+      "jumps": 3
+     },
+     {
+      "seq": "001048",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1802,
+      "n05": 2657,
+      "jumps": 0
+     },
+     {
+      "seq": "001049",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1619,
+      "n05": 2601,
+      "jumps": 0
+     },
+     {
+      "seq": "001050",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1721,
+      "n05": 2605,
+      "jumps": 0
+     },
+     {
+      "seq": "001051",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1739,
+      "n05": 2581,
+      "jumps": 2
+     }
+    ],
+    "lines": 18,
+    "lines_f025": 18,
+    "points": 50365,
+    "scored": 50357,
+    "outside": 0,
+    "off_model": 8,
+    "f025": 0.5479873701769367,
+    "f05": 0.8390094723672975,
+    "f025_cens": 0.5479003276084583,
+    "f05_cens": 0.8388762037128958,
+    "jumps_per_1k": 1.151776317095935
+   },
+   "z2902_5098": {
+    "z": [
+     2902,
+     5098
+    ],
+    "per_line": [
+     {
+      "seq": "001001",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3057,
+      "off_model": 22,
+      "n025": 1358,
+      "n05": 2271,
+      "jumps": 4
+     },
+     {
+      "seq": "001002",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1529,
+      "n05": 2482,
+      "jumps": 4
+     },
+     {
+      "seq": "001003",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1602,
+      "n05": 2544,
+      "jumps": 6
+     },
+     {
+      "seq": "001004",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1697,
+      "n05": 2664,
+      "jumps": 4
+     },
+     {
+      "seq": "001005",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1624,
+      "n05": 2472,
+      "jumps": 8
+     },
+     {
+      "seq": "001006",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1502,
+      "n05": 2355,
+      "jumps": 7
+     },
+     {
+      "seq": "001007",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1572,
+      "n05": 2457,
+      "jumps": 2
+     },
+     {
+      "seq": "001008",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1712,
+      "n05": 2657,
+      "jumps": 1
+     },
+     {
+      "seq": "001009",
+      "points": 1599,
+      "inside": 1599,
+      "outside": 0,
+      "scored": 1599,
+      "off_model": 0,
+      "n025": 937,
+      "n05": 1416,
+      "jumps": 2
+     },
+     {
+      "seq": "001022",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1400,
+      "n05": 2339,
+      "jumps": 4
+     },
+     {
+      "seq": "001023",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1351,
+      "n05": 2315,
+      "jumps": 4
+     },
+     {
+      "seq": "001024",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1604,
+      "n05": 2465,
+      "jumps": 4
+     },
+     {
+      "seq": "001025",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1580,
+      "n05": 2402,
+      "jumps": 2
+     },
+     {
+      "seq": "001026",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1787,
+      "n05": 2603,
+      "jumps": 0
+     },
+     {
+      "seq": "001027",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1660,
+      "n05": 2528,
+      "jumps": 0
+     },
+     {
+      "seq": "001028",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1707,
+      "n05": 2557,
+      "jumps": 2
+     },
+     {
+      "seq": "001029",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1500,
+      "n05": 2415,
+      "jumps": 5
+     },
+     {
+      "seq": "001030",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1683,
+      "n05": 2528,
+      "jumps": 1
+     },
+     {
+      "seq": "001031",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1607,
+      "n05": 2473,
+      "jumps": 12
+     },
+     {
+      "seq": "001032",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1366,
+      "n05": 2273,
+      "jumps": 4
+     },
+     {
+      "seq": "001033",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1481,
+      "n05": 2360,
+      "jumps": 3
+     },
+     {
+      "seq": "001034",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1393,
+      "n05": 2244,
+      "jumps": 5
+     },
+     {
+      "seq": "001035",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1529,
+      "n05": 2407,
+      "jumps": 4
+     },
+     {
+      "seq": "001036",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1438,
+      "n05": 2373,
+      "jumps": 1
+     },
+     {
+      "seq": "001037",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1626,
+      "n05": 2510,
+      "jumps": 0
+     },
+     {
+      "seq": "001038",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1681,
+      "n05": 2486,
+      "jumps": 2
+     },
+     {
+      "seq": "001039",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1768,
+      "n05": 2651,
+      "jumps": 1
+     },
+     {
+      "seq": "001040",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1620,
+      "n05": 2481,
+      "jumps": 1
+     },
+     {
+      "seq": "001041",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1582,
+      "n05": 2502,
+      "jumps": 1
+     },
+     {
+      "seq": "001042",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1577,
+      "n05": 2428,
+      "jumps": 1
+     },
+     {
+      "seq": "001043",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1652,
+      "n05": 2503,
+      "jumps": 0
+     },
+     {
+      "seq": "001044",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1719,
+      "n05": 2592,
+      "jumps": 0
+     },
+     {
+      "seq": "001045",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1706,
+      "n05": 2555,
+      "jumps": 2
+     },
+     {
+      "seq": "001046",
+      "points": 2822,
+      "inside": 2822,
+      "outside": 0,
+      "scored": 2822,
+      "off_model": 0,
+      "n025": 1545,
+      "n05": 2411,
+      "jumps": 2
+     },
+     {
+      "seq": "001047",
+      "points": 1488,
+      "inside": 1488,
+      "outside": 0,
+      "scored": 1488,
+      "off_model": 0,
+      "n025": 803,
+      "n05": 1261,
+      "jumps": 1
+     }
+    ],
+    "lines": 35,
+    "lines_f025": 35,
+    "points": 100525,
+    "scored": 100503,
+    "outside": 0,
+    "off_model": 22,
+    "f025": 0.5362824990298797,
+    "f05": 0.8355969473548053,
+    "f025_cens": 0.5361651330514797,
+    "f05_cens": 0.8354140761004725,
+    "jumps_per_1k": 0.9949951742734048
+   },
+   "z3350_4300": {
+    "z": [
+     3350,
+     4300
+    ],
+    "per_line": [
+     {
+      "seq": "001001",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3057,
+      "off_model": 22,
+      "n025": 1358,
+      "n05": 2271,
+      "jumps": 4
+     },
+     {
+      "seq": "001002",
+      "points": 3079,
+      "inside": 3079,
+      "outside": 0,
+      "scored": 3079,
+      "off_model": 0,
+      "n025": 1529,
+      "n05": 2482,
+      "jumps": 4
+     },
+     {
+      "seq": "001003",
+      "points": 3017,
+      "inside": 3017,
+      "outside": 0,
+      "scored": 3017,
+      "off_model": 0,
+      "n025": 1563,
+      "n05": 2488,
+      "jumps": 6
+     },
+     {
+      "seq": "001004",
+      "points": 127,
+      "inside": 127,
+      "outside": 0,
+      "scored": 127,
+      "off_model": 0,
+      "n025": 55,
+      "n05": 98,
+      "jumps": 1
+     },
+     {
+      "seq": "001023",
+      "points": 1537,
+      "inside": 1537,
+      "outside": 0,
+      "scored": 1537,
+      "off_model": 0,
+      "n025": 278,
+      "n05": 543,
+      "jumps": 7
+     },
+     {
+      "seq": "001024",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1604,
+      "n05": 2465,
+      "jumps": 4
+     },
+     {
+      "seq": "001025",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1580,
+      "n05": 2402,
+      "jumps": 2
+     },
+     {
+      "seq": "001026",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1787,
+      "n05": 2603,
+      "jumps": 0
+     },
+     {
+      "seq": "001027",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1660,
+      "n05": 2528,
+      "jumps": 0
+     },
+     {
+      "seq": "001028",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1707,
+      "n05": 2557,
+      "jumps": 2
+     },
+     {
+      "seq": "001029",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1500,
+      "n05": 2415,
+      "jumps": 5
+     },
+     {
+      "seq": "001030",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1683,
+      "n05": 2528,
+      "jumps": 1
+     },
+     {
+      "seq": "001031",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1607,
+      "n05": 2473,
+      "jumps": 12
+     },
+     {
+      "seq": "001032",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1366,
+      "n05": 2273,
+      "jumps": 4
+     },
+     {
+      "seq": "001033",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1481,
+      "n05": 2360,
+      "jumps": 3
+     },
+     {
+      "seq": "001034",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1393,
+      "n05": 2244,
+      "jumps": 5
+     },
+     {
+      "seq": "001035",
+      "points": 2916,
+      "inside": 2916,
+      "outside": 0,
+      "scored": 2916,
+      "off_model": 0,
+      "n025": 1529,
+      "n05": 2407,
+      "jumps": 4
+     },
+     {
+      "seq": "001036",
+      "points": 1545,
+      "inside": 1545,
+      "outside": 0,
+      "scored": 1545,
+      "off_model": 0,
+      "n025": 802,
+      "n05": 1302,
+      "jumps": 2
+     }
+    ],
+    "lines": 18,
+    "lines_f025": 17,
+    "points": 47376,
+    "scored": 47354,
+    "outside": 0,
+    "off_model": 22,
+    "f025": 0.5172253160268491,
+    "f05": 0.8118449192199377,
+    "f025_cens": 0.516759540695711,
+    "f05_cens": 0.8113601823708206,
+    "jumps_per_1k": 1.3763313358883689
+   }
+  }
+ },
+ "held_patches": {
+  "eval_set": "/scratch/0332/20251211183505/eval/window_eval_set.json",
+  "eval_set_sha256": "913fcfdd1206c86ac4c9b9a94cd55b5ea88c5da40695569a6cd73a13d2dcd043",
+  "satisfied_file_present": true,
+  "patches": {
+   "band-seed100019-20261019-223459-812.tifxyz": {
+    "satisfied_area": 505200.0,
+    "frozen_area": 720800.0,
+    "present": true
+   },
+   "band-seed100496-20261019-222944-632.tifxyz": {
+    "satisfied_area": 224000.0,
+    "frozen_area": 232800.0,
+    "present": true
+   },
+   "band-seed101567-20261019-223738-785.tifxyz": {
+    "satisfied_area": 443600.0,
+    "frozen_area": 472000.0,
+    "present": true
+   },
+   "band-seed102180-20261019-223343-772.tifxyz": {
+    "satisfied_area": 1600.0,
+    "frozen_area": 23600.0,
+    "present": true
+   },
+   "band-seed102494-20261019-223328-707.tifxyz": {
+    "satisfied_area": 593600.0,
+    "frozen_area": 660000.0,
+    "present": true
+   },
+   "band-seed1048459-20261019-223055-339.tifxyz": {
+    "satisfied_area": 39200.0,
+    "frozen_area": 47600.0,
+    "present": true
+   },
+   "band-seed105228-20261019-223410-403.tifxyz": {
+    "satisfied_area": 316000.0,
+    "frozen_area": 346000.0,
+    "present": true
+   },
+   "band-seed107058-20261019-223842-577.tifxyz": {
+    "satisfied_area": 384000.0,
+    "frozen_area": 571200.0,
+    "present": true
+   },
+   "band-seed107489-20261019-223228-619.tifxyz": {
+    "satisfied_area": 680000.0,
+    "frozen_area": 680400.0,
+    "present": true
+   },
+   "band-seed1079850-20261019-223116-513.tifxyz": {
+    "satisfied_area": 189200.0,
+    "frozen_area": 228400.0,
+    "present": true
+   },
+   "band-seed1080050-20261019-223611-533.tifxyz": {
+    "satisfied_area": 46000.0,
+    "frozen_area": 53200.0,
+    "present": true
+   },
+   "band-seed108100-20261019-223411-018.tifxyz": {
+    "satisfied_area": 359200.0,
+    "frozen_area": 690400.0,
+    "present": true
+   },
+   "band-seed1111945-20261019-224052-957.tifxyz": {
+    "satisfied_area": 233600.0,
+    "frozen_area": 452000.0,
+    "present": true
+   },
+   "band-seed11136-20261019-222853-336.tifxyz": {
+    "satisfied_area": 37200.0,
+    "frozen_area": 38400.0,
+    "present": true
+   },
+   "band-seed112761-20261019-223035-363.tifxyz": {
+    "satisfied_area": 63600.0,
+    "frozen_area": 110000.0,
+    "present": true
+   },
+   "band-seed114379-20261019-223942-999.tifxyz": {
+    "satisfied_area": 10800.0,
+    "frozen_area": 15600.0,
+    "present": true
+   },
+   "band-seed1148515-20261019-222843-644.tifxyz": {
+    "satisfied_area": 350800.0,
+    "frozen_area": 397200.0,
+    "present": true
+   },
+   "band-seed115569-20261019-223540-982.tifxyz": {
+    "satisfied_area": 62000.0,
+    "frozen_area": 68000.0,
+    "present": true
+   },
+   "band-seed115908-20261019-223917-292.tifxyz": {
+    "satisfied_area": 40400.0,
+    "frozen_area": 83600.0,
+    "present": true
+   },
+   "band-seed1165844-20261019-222758-219.tifxyz": {
+    "satisfied_area": 13200.0,
+    "frozen_area": 18800.0,
+    "present": true
+   },
+   "band-seed116626-20261019-224241-135.tifxyz": {
+    "satisfied_area": 192400.0,
+    "frozen_area": 232000.0,
+    "present": true
+   },
+   "band-seed1166928-20261019-223723-776.tifxyz": {
+    "satisfied_area": 321600.0,
+    "frozen_area": 375200.0,
+    "present": true
+   },
+   "band-seed1166991-20261019-223034-704.tifxyz": {
+    "satisfied_area": 90800.0,
+    "frozen_area": 141200.0,
+    "present": true
+   },
+   "band-seed1172311-20261019-223144-926.tifxyz": {
+    "satisfied_area": 92000.0,
+    "frozen_area": 137200.0,
+    "present": true
+   },
+   "band-seed1172728-20261019-222801-827.tifxyz": {
+    "satisfied_area": 75600.0,
+    "frozen_area": 182400.0,
+    "present": true
+   },
+   "band-seed117462-20261019-222854-976.tifxyz": {
+    "satisfied_area": 72000.0,
+    "frozen_area": 150800.0,
+    "present": true
+   },
+   "band-seed1180951-20261019-223831-650.tifxyz": {
+    "satisfied_area": 660000.0,
+    "frozen_area": 717600.0,
+    "present": true
+   },
+   "band-seed119867-20261019-223248-531.tifxyz": {
+    "satisfied_area": 457600.0,
+    "frozen_area": 474800.0,
+    "present": true
+   },
+   "band-seed120847-20261019-224207-488.tifxyz": {
+    "satisfied_area": 647600.0,
+    "frozen_area": 681200.0,
+    "present": true
+   },
+   "band-seed1214476-20261019-223423-230.tifxyz": {
+    "satisfied_area": 43600.0,
+    "frozen_area": 52400.0,
+    "present": true
+   },
+   "band-seed121712-20261019-223241-694.tifxyz": {
+    "satisfied_area": 208400.0,
+    "frozen_area": 235600.0,
+    "present": true
+   },
+   "band-seed1220055-20261019-224137-661.tifxyz": {
+    "satisfied_area": 284800.0,
+    "frozen_area": 353200.0,
+    "present": true
+   },
+   "band-seed122106-20261019-223208-929.tifxyz": {
+    "satisfied_area": 444000.0,
+    "frozen_area": 614800.0,
+    "present": true
+   },
+   "band-seed1222020-20261019-222932-801.tifxyz": {
+    "satisfied_area": 57200.0,
+    "frozen_area": 97600.0,
+    "present": true
+   },
+   "band-seed1225132-20261019-224228-804.tifxyz": {
+    "satisfied_area": 154000.0,
+    "frozen_area": 268400.0,
+    "present": true
+   },
+   "band-seed1232661-20261019-222841-703.tifxyz": {
+    "satisfied_area": 102800.0,
+    "frozen_area": 106800.0,
+    "present": true
+   },
+   "band-seed123533-20261019-224019-117.tifxyz": {
+    "satisfied_area": 445600.0,
+    "frozen_area": 510800.0,
+    "present": true
+   },
+   "band-seed123558-20261019-223718-742.tifxyz": {
+    "satisfied_area": 36000.0,
+    "frozen_area": 60800.0,
+    "present": true
+   },
+   "band-seed1237010-20261019-222913-948.tifxyz": {
+    "satisfied_area": 75200.0,
+    "frozen_area": 81600.0,
+    "present": true
+   },
+   "band-seed1239209-20261019-223617-491.tifxyz": {
+    "satisfied_area": 650000.0,
+    "frozen_area": 745600.0,
+    "present": true
+   },
+   "band-seed1242193-20261019-224106-768.tifxyz": {
+    "satisfied_area": 284400.0,
+    "frozen_area": 336400.0,
+    "present": true
+   },
+   "band-seed1245990-20261019-223517-295.tifxyz": {
+    "satisfied_area": 485200.0,
+    "frozen_area": 553200.0,
+    "present": true
+   },
+   "band-seed1247971-20261019-223248-769.tifxyz": {
+    "satisfied_area": 343600.0,
+    "frozen_area": 443600.0,
+    "present": true
+   },
+   "band-seed1249404-20261019-223711-463.tifxyz": {
+    "satisfied_area": 444800.0,
+    "frozen_area": 496800.0,
+    "present": true
+   },
+   "band-seed12509-20261019-222832-611.tifxyz": {
+    "satisfied_area": 31600.0,
+    "frozen_area": 32400.0,
+    "present": true
+   },
+   "band-seed1256110-20261019-223226-737.tifxyz": {
+    "satisfied_area": 114000.0,
+    "frozen_area": 123200.0,
+    "present": true
+   },
+   "band-seed1256781-20261019-223739-099.tifxyz": {
+    "satisfied_area": 516000.0,
+    "frozen_area": 613600.0,
+    "present": true
+   },
+   "band-seed1258355-20261019-224119-320.tifxyz": {
+    "satisfied_area": 396800.0,
+    "frozen_area": 428000.0,
+    "present": true
+   },
+   "band-seed1258567-20261019-223523-873.tifxyz": {
+    "satisfied_area": 173600.0,
+    "frozen_area": 193200.0,
+    "present": true
+   },
+   "band-seed1259270-20261019-222821-268.tifxyz": {
+    "satisfied_area": 187600.0,
+    "frozen_area": 311200.0,
+    "present": true
+   },
+   "band-seed1269721-20261019-222743-931.tifxyz": {
+    "satisfied_area": 6800.0,
+    "frozen_area": 12400.0,
+    "present": true
+   },
+   "band-seed1275723-20261019-223255-532.tifxyz": {
+    "satisfied_area": 198000.0,
+    "frozen_area": 203200.0,
+    "present": true
+   },
+   "band-seed1275744-20261019-223515-282.tifxyz": {
+    "satisfied_area": 81600.0,
+    "frozen_area": 177200.0,
+    "present": true
+   },
+   "band-seed12758-20261019-222818-278.tifxyz": {
+    "satisfied_area": 59600.0,
+    "frozen_area": 67200.0,
+    "present": true
+   },
+   "band-seed1277758-20261019-223119-724.tifxyz": {
+    "satisfied_area": 574400.0,
+    "frozen_area": 705200.0,
+    "present": true
+   },
+   "band-seed1277810-20261019-224141-165.tifxyz": {
+    "satisfied_area": 326800.0,
+    "frozen_area": 350800.0,
+    "present": true
+   },
+   "band-seed1282254-20261019-223856-888.tifxyz": {
+    "satisfied_area": 22400.0,
+    "frozen_area": 34400.0,
+    "present": true
+   },
+   "band-seed1282868-20261019-223629-060.tifxyz": {
+    "satisfied_area": 13200.0,
+    "frozen_area": 24000.0,
+    "present": true
+   },
+   "band-seed1285954-20261019-223929-465.tifxyz": {
+    "satisfied_area": 2000.0,
+    "frozen_area": 101200.0,
+    "present": true
+   },
+   "band-seed1287034-20261019-224001-607.tifxyz": {
+    "satisfied_area": 800.0,
+    "frozen_area": 19600.0,
+    "present": true
+   },
+   "band-seed128718-20261019-222737-492.tifxyz": {
+    "satisfied_area": 108800.0,
+    "frozen_area": 132400.0,
+    "present": true
+   },
+   "band-seed1289239-20261019-222755-946.tifxyz": {
+    "satisfied_area": 35600.0,
+    "frozen_area": 236000.0,
+    "present": true
+   },
+   "band-seed1290594-20261019-223112-108.tifxyz": {
+    "satisfied_area": 38000.0,
+    "frozen_area": 46400.0,
+    "present": true
+   },
+   "band-seed129727-20261019-223339-099.tifxyz": {
+    "satisfied_area": 81600.0,
+    "frozen_area": 253600.0,
+    "present": true
+   },
+   "band-seed1298222-20261019-223138-755.tifxyz": {
+    "satisfied_area": 8400.0,
+    "frozen_area": 14000.0,
+    "present": true
+   },
+   "band-seed1301887-20261019-223647-072.tifxyz": {
+    "satisfied_area": 63200.0,
+    "frozen_area": 141600.0,
+    "present": true
+   },
+   "band-seed1303739-20261019-222929-665.tifxyz": {
+    "satisfied_area": 6400.0,
+    "frozen_area": 6400.0,
+    "present": true
+   },
+   "band-seed1304622-20261019-223740-146.tifxyz": {
+    "satisfied_area": 11600.0,
+    "frozen_area": 23200.0,
+    "present": true
+   },
+   "band-seed130602-20261019-223921-104.tifxyz": {
+    "satisfied_area": 12800.0,
+    "frozen_area": 19600.0,
+    "present": true
+   },
+   "band-seed1308286-20261019-223409-089.tifxyz": {
+    "satisfied_area": 29200.0,
+    "frozen_area": 33600.0,
+    "present": true
+   },
+   "band-seed1308977-20261019-223325-912.tifxyz": {
+    "satisfied_area": 538800.0,
+    "frozen_area": 570400.0,
+    "present": true
+   },
+   "band-seed1313840-20261019-223429-827.tifxyz": {
+    "satisfied_area": 33200.0,
+    "frozen_area": 33200.0,
+    "present": true
+   },
+   "band-seed1314817-20261019-223348-757.tifxyz": {
+    "satisfied_area": 117200.0,
+    "frozen_area": 272400.0,
+    "present": true
+   },
+   "band-seed1315652-20261019-223428-779.tifxyz": {
+    "satisfied_area": 565600.0,
+    "frozen_area": 598400.0,
+    "present": true
+   },
+   "band-seed132598-20261019-224157-097.tifxyz": {
+    "satisfied_area": 708000.0,
+    "frozen_area": 718800.0,
+    "present": true
+   },
+   "band-seed1330317-20261019-223832-754.tifxyz": {
+    "satisfied_area": 17200.0,
+    "frozen_area": 31600.0,
+    "present": true
+   },
+   "band-seed1331937-20261019-223827-421.tifxyz": {
+    "satisfied_area": 214400.0,
+    "frozen_area": 276800.0,
+    "present": true
+   },
+   "band-seed133369-20261019-224253-993.tifxyz": {
+    "satisfied_area": 312000.0,
+    "frozen_area": 576800.0,
+    "present": true
+   },
+   "band-seed1334299-20261019-222908-457.tifxyz": {
+    "satisfied_area": 658800.0,
+    "frozen_area": 670400.0,
+    "present": true
+   },
+   "band-seed1334570-20261019-223053-919.tifxyz": {
+    "satisfied_area": 76400.0,
+    "frozen_area": 119200.0,
+    "present": true
+   },
+   "band-seed1335183-20261019-223959-892.tifxyz": {
+    "satisfied_area": 161200.0,
+    "frozen_area": 231600.0,
+    "present": true
+   },
+   "band-seed133612-20261019-222737-194.tifxyz": {
+    "satisfied_area": 68400.0,
+    "frozen_area": 134400.0,
+    "present": true
+   },
+   "band-seed1336411-20261019-222902-246.tifxyz": {
+    "satisfied_area": 59200.0,
+    "frozen_area": 100800.0,
+    "present": true
+   },
+   "band-seed1337049-20261019-223125-225.tifxyz": {
+    "satisfied_area": 185200.0,
+    "frozen_area": 199600.0,
+    "present": true
+   },
+   "band-seed1337133-20261019-224035-036.tifxyz": {
+    "satisfied_area": 526400.0,
+    "frozen_area": 540000.0,
+    "present": true
+   },
+   "band-seed1339606-20261019-223431-973.tifxyz": {
+    "satisfied_area": 164800.0,
+    "frozen_area": 192000.0,
+    "present": true
+   },
+   "band-seed1343467-20261019-223431-138.tifxyz": {
+    "satisfied_area": 63200.0,
+    "frozen_area": 108800.0,
+    "present": true
+   },
+   "band-seed1352092-20261019-223900-923.tifxyz": {
+    "satisfied_area": 266400.0,
+    "frozen_area": 481200.0,
+    "present": true
+   },
+   "band-seed136046-20261019-223653-975.tifxyz": {
+    "satisfied_area": 431600.0,
+    "frozen_area": 590800.0,
+    "present": true
+   },
+   "band-seed1364515-20261019-223307-624.tifxyz": {
+    "satisfied_area": 380000.0,
+    "frozen_area": 518400.0,
+    "present": true
+   },
+   "band-seed1366678-20261019-223720-472.tifxyz": {
+    "satisfied_area": 130000.0,
+    "frozen_area": 139200.0,
+    "present": true
+   },
+   "band-seed136874-20261019-223221-877.tifxyz": {
+    "satisfied_area": 465200.0,
+    "frozen_area": 640000.0,
+    "present": true
+   },
+   "band-seed1368763-20261019-223436-685.tifxyz": {
+    "satisfied_area": 80400.0,
+    "frozen_area": 85600.0,
+    "present": true
+   },
+   "band-seed136943-20261019-222920-039.tifxyz": {
+    "satisfied_area": 353600.0,
+    "frozen_area": 354800.0,
+    "present": true
+   },
+   "band-seed1369670-20261019-223831-979.tifxyz": {
+    "satisfied_area": 684800.0,
+    "frozen_area": 723200.0,
+    "present": true
+   },
+   "band-seed1372987-20261019-223920-538.tifxyz": {
+    "satisfied_area": 19200.0,
+    "frozen_area": 19200.0,
+    "present": true
+   },
+   "band-seed139572-20261019-224040-388.tifxyz": {
+    "satisfied_area": 115200.0,
+    "frozen_area": 182000.0,
+    "present": true
+   },
+   "band-seed1397461-20261019-223457-221.tifxyz": {
+    "satisfied_area": 303600.0,
+    "frozen_area": 386000.0,
+    "present": true
+   },
+   "band-seed1403081-20261019-222722-473.tifxyz": {
+    "satisfied_area": 26400.0,
+    "frozen_area": 26800.0,
+    "present": true
+   },
+   "band-seed1419657-20261019-222928-480.tifxyz": {
+    "satisfied_area": 220800.0,
+    "frozen_area": 225200.0,
+    "present": true
+   },
+   "band-seed1437965-20261019-222818-502.tifxyz": {
+    "satisfied_area": 11200.0,
+    "frozen_area": 11200.0,
+    "present": true
+   },
+   "band-seed1442636-20261019-223734-623.tifxyz": {
+    "satisfied_area": 342400.0,
+    "frozen_area": 406000.0,
+    "present": true
+   },
+   "band-seed1458767-20261019-223905-803.tifxyz": {
+    "satisfied_area": 192400.0,
+    "frozen_area": 208000.0,
+    "present": true
+   },
+   "band-seed1465029-20261019-223254-765.tifxyz": {
+    "satisfied_area": 92400.0,
+    "frozen_area": 137200.0,
+    "present": true
+   },
+   "band-seed147047-20261019-223448-038.tifxyz": {
+    "satisfied_area": 84000.0,
+    "frozen_area": 613200.0,
+    "present": true
+   },
+   "band-seed147049-20261019-224011-807.tifxyz": {
+    "satisfied_area": 468000.0,
+    "frozen_area": 532800.0,
+    "present": true
+   },
+   "band-seed147965-20261019-223311-291.tifxyz": {
+    "satisfied_area": 4000.0,
+    "frozen_area": 33600.0,
+    "present": true
+   },
+   "band-seed1481346-20261019-224202-640.tifxyz": {
+    "satisfied_area": 285200.0,
+    "frozen_area": 336800.0,
+    "present": true
+   },
+   "band-seed148374-20261019-224124-939.tifxyz": {
+    "satisfied_area": 156800.0,
+    "frozen_area": 193200.0,
+    "present": true
+   },
+   "band-seed148886-20261019-223251-533.tifxyz": {
+    "satisfied_area": 460000.0,
+    "frozen_area": 675200.0,
+    "present": true
+   },
+   "band-seed1514607-20261019-222909-832.tifxyz": {
+    "satisfied_area": 109600.0,
+    "frozen_area": 412400.0,
+    "present": true
+   },
+   "band-seed1515822-20261019-223657-824.tifxyz": {
+    "satisfied_area": 402400.0,
+    "frozen_area": 417600.0,
+    "present": true
+   },
+   "band-seed152299-20261019-223921-693.tifxyz": {
+    "satisfied_area": 90400.0,
+    "frozen_area": 189200.0,
+    "present": true
+   },
+   "band-seed152479-20261019-224120-093.tifxyz": {
+    "satisfied_area": 200000.0,
+    "frozen_area": 228800.0,
+    "present": true
+   },
+   "band-seed1526646-20261019-224114-041.tifxyz": {
+    "satisfied_area": 185200.0,
+    "frozen_area": 325200.0,
+    "present": true
+   },
+   "band-seed153616-20261019-223928-837.tifxyz": {
+    "satisfied_area": 266000.0,
+    "frozen_area": 393200.0,
+    "present": true
+   },
+   "band-seed1581607-20261019-222959-060.tifxyz": {
+    "satisfied_area": 164400.0,
+    "frozen_area": 427200.0,
+    "present": true
+   },
+   "band-seed159122-20261019-222746-748.tifxyz": {
+    "satisfied_area": 9600.0,
+    "frozen_area": 13600.0,
+    "present": true
+   },
+   "band-seed159213-20261019-223454-568.tifxyz": {
+    "satisfied_area": 562000.0,
+    "frozen_area": 573600.0,
+    "present": true
+   },
+   "band-seed159579-20261019-223358-899.tifxyz": {
+    "satisfied_area": 170400.0,
+    "frozen_area": 513200.0,
+    "present": true
+   },
+   "band-seed16004-20261019-223601-637.tifxyz": {
+    "satisfied_area": 138800.0,
+    "frozen_area": 154400.0,
+    "present": true
+   },
+   "band-seed160278-20261019-223505-209.tifxyz": {
+    "satisfied_area": 122800.0,
+    "frozen_area": 146800.0,
+    "present": true
+   },
+   "band-seed160627-20261019-222740-650.tifxyz": {
+    "satisfied_area": 0.0,
+    "frozen_area": 4400.0,
+    "present": true
+   },
+   "band-seed164276-20261019-223846-673.tifxyz": {
+    "satisfied_area": 37200.0,
+    "frozen_area": 50800.0,
+    "present": true
+   },
+   "band-seed165460-20261019-223313-893.tifxyz": {
+    "satisfied_area": 46000.0,
+    "frozen_area": 152400.0,
+    "present": true
+   },
+   "band-seed166343-20261019-222740-981.tifxyz": {
+    "satisfied_area": 71600.0,
+    "frozen_area": 140800.0,
+    "present": true
+   },
+   "band-seed167412-20261019-223132-682.tifxyz": {
+    "satisfied_area": 450000.0,
+    "frozen_area": 502000.0,
+    "present": true
+   },
+   "band-seed169510-20261019-222734-122.tifxyz": {
+    "satisfied_area": 504800.0,
+    "frozen_area": 631600.0,
+    "present": true
+   },
+   "band-seed170451-20261019-224047-573.tifxyz": {
+    "satisfied_area": 140400.0,
+    "frozen_area": 295200.0,
+    "present": true
+   },
+   "band-seed171208-20261019-222727-757.tifxyz": {
+    "satisfied_area": 4400.0,
+    "frozen_area": 12000.0,
+    "present": true
+   },
+   "band-seed172679-20261019-223809-015.tifxyz": {
+    "satisfied_area": 34000.0,
+    "frozen_area": 98400.0,
+    "present": true
+   },
+   "band-seed175251-20261019-223402-823.tifxyz": {
+    "satisfied_area": 68400.0,
+    "frozen_area": 168400.0,
+    "present": true
+   },
+   "band-seed175859-20261019-224226-947.tifxyz": {
+    "satisfied_area": 110400.0,
+    "frozen_area": 406400.0,
+    "present": true
+   },
+   "band-seed176270-20261019-223937-442.tifxyz": {
+    "satisfied_area": 230000.0,
+    "frozen_area": 461600.0,
+    "present": true
+   },
+   "band-seed177989-20261019-223008-577.tifxyz": {
+    "satisfied_area": 296000.0,
+    "frozen_area": 501600.0,
+    "present": true
+   },
+   "band-seed17959-20261019-223835-369.tifxyz": {
+    "satisfied_area": 181600.0,
+    "frozen_area": 192800.0,
+    "present": true
+   },
+   "band-seed18156-20261019-223210-040.tifxyz": {
+    "satisfied_area": 102800.0,
+    "frozen_area": 128400.0,
+    "present": true
+   },
+   "band-seed181875-20261019-222945-285.tifxyz": {
+    "satisfied_area": 450400.0,
+    "frozen_area": 591200.0,
+    "present": true
+   },
+   "band-seed182044-20261019-223338-369.tifxyz": {
+    "satisfied_area": 30400.0,
+    "frozen_area": 208800.0,
+    "present": true
+   },
+   "band-seed183196-20261019-223612-728.tifxyz": {
+    "satisfied_area": 690400.0,
+    "frozen_area": 719600.0,
+    "present": true
+   },
+   "band-seed183464-20261019-223129-746.tifxyz": {
+    "satisfied_area": 406800.0,
+    "frozen_area": 427600.0,
+    "present": true
+   },
+   "band-seed183717-20261019-223431-097.tifxyz": {
+    "satisfied_area": 318400.0,
+    "frozen_area": 389600.0,
+    "present": true
+   },
+   "band-seed184695-20261019-222838-445.tifxyz": {
+    "satisfied_area": 1200.0,
+    "frozen_area": 3600.0,
+    "present": true
+   },
+   "band-seed185211-20261019-223906-646.tifxyz": {
+    "satisfied_area": 72400.0,
+    "frozen_area": 95600.0,
+    "present": true
+   },
+   "band-seed18583-20261019-223417-181.tifxyz": {
+    "satisfied_area": 10000.0,
+    "frozen_area": 12800.0,
+    "present": true
+   },
+   "band-seed189722-20261019-224103-574.tifxyz": {
+    "satisfied_area": 146800.0,
+    "frozen_area": 388000.0,
+    "present": true
+   },
+   "band-seed190790-20261019-224234-043.tifxyz": {
+    "satisfied_area": 146000.0,
+    "frozen_area": 339200.0,
+    "present": true
+   },
+   "band-seed19464-20261019-223200-390.tifxyz": {
+    "satisfied_area": 173600.0,
+    "frozen_area": 190800.0,
+    "present": true
+   },
+   "band-seed196870-20261019-223623-181.tifxyz": {
+    "satisfied_area": 98400.0,
+    "frozen_area": 150000.0,
+    "present": true
+   },
+   "band-seed199190-20261019-222726-517.tifxyz": {
+    "satisfied_area": 73200.0,
+    "frozen_area": 205200.0,
+    "present": true
+   },
+   "band-seed200437-20261019-223238-082.tifxyz": {
+    "satisfied_area": 22800.0,
+    "frozen_area": 81600.0,
+    "present": true
+   },
+   "band-seed203349-20261019-223215-504.tifxyz": {
+    "satisfied_area": 17600.0,
+    "frozen_area": 41600.0,
+    "present": true
+   },
+   "band-seed20357-20261019-223006-067.tifxyz": {
+    "satisfied_area": 90400.0,
+    "frozen_area": 180800.0,
+    "present": true
+   },
+   "band-seed205384-20261019-224010-155.tifxyz": {
+    "satisfied_area": 16000.0,
+    "frozen_area": 17600.0,
+    "present": true
+   },
+   "band-seed206072-20261019-223625-590.tifxyz": {
+    "satisfied_area": 278400.0,
+    "frozen_area": 320000.0,
+    "present": true
+   },
+   "band-seed206779-20261019-223128-178.tifxyz": {
+    "satisfied_area": 54000.0,
+    "frozen_area": 60400.0,
+    "present": true
+   },
+   "band-seed208439-20261019-224119-293.tifxyz": {
+    "satisfied_area": 197200.0,
+    "frozen_area": 278400.0,
+    "present": true
+   },
+   "band-seed21464-20261019-223055-434.tifxyz": {
+    "satisfied_area": 156400.0,
+    "frozen_area": 173600.0,
+    "present": true
+   },
+   "band-seed215008-20261019-223517-444.tifxyz": {
+    "satisfied_area": 66400.0,
+    "frozen_area": 152400.0,
+    "present": true
+   },
+   "band-seed216144-20261019-224238-121.tifxyz": {
+    "satisfied_area": 1600.0,
+    "frozen_area": 3600.0,
+    "present": true
+   },
+   "band-seed222482-20261019-223937-916.tifxyz": {
+    "satisfied_area": 4400.0,
+    "frozen_area": 14800.0,
+    "present": true
+   },
+   "band-seed228535-20261019-224012-708.tifxyz": {
+    "satisfied_area": 7200.0,
+    "frozen_area": 13200.0,
+    "present": true
+   },
+   "band-seed230867-20261019-223758-555.tifxyz": {
+    "satisfied_area": 47600.0,
+    "frozen_area": 61600.0,
+    "present": true
+   },
+   "band-seed235273-20261019-223423-860.tifxyz": {
+    "satisfied_area": 7600.0,
+    "frozen_area": 10400.0,
+    "present": true
+   },
+   "band-seed24151-20261019-224230-117.tifxyz": {
+    "satisfied_area": 112400.0,
+    "frozen_area": 155200.0,
+    "present": true
+   },
+   "band-seed25147-20261019-223356-714.tifxyz": {
+    "satisfied_area": 99600.0,
+    "frozen_area": 129200.0,
+    "present": true
+   },
+   "band-seed25588-20261019-223140-849.tifxyz": {
+    "satisfied_area": 232000.0,
+    "frozen_area": 237200.0,
+    "present": true
+   },
+   "band-seed26001-20261019-223238-520.tifxyz": {
+    "satisfied_area": 255200.0,
+    "frozen_area": 269200.0,
+    "present": true
+   },
+   "band-seed26520-20261019-223356-629.tifxyz": {
+    "satisfied_area": 173600.0,
+    "frozen_area": 247600.0,
+    "present": true
+   },
+   "band-seed26648-20261019-223803-542.tifxyz": {
+    "satisfied_area": 70800.0,
+    "frozen_area": 300800.0,
+    "present": true
+   },
+   "band-seed27809-20261019-223706-699.tifxyz": {
+    "satisfied_area": 69600.0,
+    "frozen_area": 215600.0,
+    "present": true
+   },
+   "band-seed30283-20261019-223630-347.tifxyz": {
+    "satisfied_area": 48800.0,
+    "frozen_area": 54000.0,
+    "present": true
+   },
+   "band-seed31271-20261019-223050-858.tifxyz": {
+    "satisfied_area": 176400.0,
+    "frozen_area": 359200.0,
+    "present": true
+   },
+   "band-seed33532-20261019-222757-145.tifxyz": {
+    "satisfied_area": 338800.0,
+    "frozen_area": 350800.0,
+    "present": true
+   },
+   "band-seed34090-20261019-223219-404.tifxyz": {
+    "satisfied_area": 435200.0,
+    "frozen_area": 436000.0,
+    "present": true
+   },
+   "band-seed35734-20261019-223233-545.tifxyz": {
+    "satisfied_area": 113600.0,
+    "frozen_area": 180000.0,
+    "present": true
+   },
+   "band-seed36526-20261019-223617-872.tifxyz": {
+    "satisfied_area": 162000.0,
+    "frozen_area": 197600.0,
+    "present": true
+   },
+   "band-seed37150-20261019-223602-413.tifxyz": {
+    "satisfied_area": 428800.0,
+    "frozen_area": 488400.0,
+    "present": true
+   },
+   "band-seed37263-20261019-222819-327.tifxyz": {
+    "satisfied_area": 166000.0,
+    "frozen_area": 214800.0,
+    "present": true
+   },
+   "band-seed39494-20261019-223518-929.tifxyz": {
+    "satisfied_area": 374800.0,
+    "frozen_area": 388400.0,
+    "present": true
+   },
+   "band-seed40217-20261019-223024-945.tifxyz": {
+    "satisfied_area": 472800.0,
+    "frozen_area": 513200.0,
+    "present": true
+   },
+   "band-seed41056-20261019-223850-052.tifxyz": {
+    "satisfied_area": 286800.0,
+    "frozen_area": 331200.0,
+    "present": true
+   },
+   "band-seed41127-20261019-224039-495.tifxyz": {
+    "satisfied_area": 264800.0,
+    "frozen_area": 544800.0,
+    "present": true
+   },
+   "band-seed45511-20261019-223927-490.tifxyz": {
+    "satisfied_area": 603600.0,
+    "frozen_area": 676800.0,
+    "present": true
+   },
+   "band-seed46228-20261019-223616-089.tifxyz": {
+    "satisfied_area": 27200.0,
+    "frozen_area": 100800.0,
+    "present": true
+   },
+   "band-seed47901-20261019-223019-301.tifxyz": {
+    "satisfied_area": 294000.0,
+    "frozen_area": 380000.0,
+    "present": true
+   },
+   "band-seed48312-20261019-223942-954.tifxyz": {
+    "satisfied_area": 223600.0,
+    "frozen_area": 367600.0,
+    "present": true
+   },
+   "band-seed48683-20261019-223534-210.tifxyz": {
+    "satisfied_area": 44800.0,
+    "frozen_area": 45200.0,
+    "present": true
+   },
+   "band-seed49374-20261019-223707-722.tifxyz": {
+    "satisfied_area": 139600.0,
+    "frozen_area": 235600.0,
+    "present": true
+   },
+   "band-seed50290-20261019-223844-447.tifxyz": {
+    "satisfied_area": 112000.0,
+    "frozen_area": 128000.0,
+    "present": true
+   },
+   "band-seed50463-20261019-223422-930.tifxyz": {
+    "satisfied_area": 49200.0,
+    "frozen_area": 64800.0,
+    "present": true
+   },
+   "band-seed51616-20261019-223943-867.tifxyz": {
+    "satisfied_area": 549200.0,
+    "frozen_area": 590000.0,
+    "present": true
+   },
+   "band-seed520641-20261019-223829-608.tifxyz": {
+    "satisfied_area": 92000.0,
+    "frozen_area": 112400.0,
+    "present": true
+   },
+   "band-seed525630-20261019-224005-307.tifxyz": {
+    "satisfied_area": 17200.0,
+    "frozen_area": 17200.0,
+    "present": true
+   },
+   "band-seed53246-20261019-223557-952.tifxyz": {
+    "satisfied_area": 154800.0,
+    "frozen_area": 362000.0,
+    "present": true
+   },
+   "band-seed54088-20261019-223504-726.tifxyz": {
+    "satisfied_area": 96800.0,
+    "frozen_area": 280000.0,
+    "present": true
+   },
+   "band-seed545808-20261019-223648-618.tifxyz": {
+    "satisfied_area": 16000.0,
+    "frozen_area": 16000.0,
+    "present": true
+   },
+   "band-seed546647-20261019-223456-761.tifxyz": {
+    "satisfied_area": 48800.0,
+    "frozen_area": 97200.0,
+    "present": true
+   },
+   "band-seed547321-20261019-223954-095.tifxyz": {
+    "satisfied_area": 292400.0,
+    "frozen_area": 540000.0,
+    "present": true
+   },
+   "band-seed549309-20261019-223911-397.tifxyz": {
+    "satisfied_area": 174800.0,
+    "frozen_area": 432800.0,
+    "present": true
+   },
+   "band-seed549571-20261019-223933-263.tifxyz": {
+    "satisfied_area": 84400.0,
+    "frozen_area": 88400.0,
+    "present": true
+   },
+   "band-seed550644-20261019-223224-183.tifxyz": {
+    "satisfied_area": 228800.0,
+    "frozen_area": 288000.0,
+    "present": true
+   },
+   "band-seed550952-20261019-223034-316.tifxyz": {
+    "satisfied_area": 90000.0,
+    "frozen_area": 132400.0,
+    "present": true
+   },
+   "band-seed55235-20261019-223144-243.tifxyz": {
+    "satisfied_area": 26000.0,
+    "frozen_area": 341200.0,
+    "present": true
+   },
+   "band-seed552528-20261019-223025-307.tifxyz": {
+    "satisfied_area": 110400.0,
+    "frozen_area": 192800.0,
+    "present": true
+   },
+   "band-seed565330-20261019-223753-195.tifxyz": {
+    "satisfied_area": 88800.0,
+    "frozen_area": 234000.0,
+    "present": true
+   },
+   "band-seed566373-20261019-224244-317.tifxyz": {
+    "satisfied_area": 216800.0,
+    "frozen_area": 246400.0,
+    "present": true
+   },
+   "band-seed56855-20261019-223830-695.tifxyz": {
+    "satisfied_area": 119200.0,
+    "frozen_area": 137200.0,
+    "present": true
+   },
+   "band-seed580871-20261019-223054-157.tifxyz": {
+    "satisfied_area": 112800.0,
+    "frozen_area": 150000.0,
+    "present": true
+   },
+   "band-seed580897-20261019-223736-965.tifxyz": {
+    "satisfied_area": 391600.0,
+    "frozen_area": 486800.0,
+    "present": true
+   },
+   "band-seed58235-20261019-224151-408.tifxyz": {
+    "satisfied_area": 474800.0,
+    "frozen_area": 493600.0,
+    "present": true
+   },
+   "band-seed584087-20261019-223323-508.tifxyz": {
+    "satisfied_area": 219600.0,
+    "frozen_area": 236400.0,
+    "present": true
+   },
+   "band-seed587053-20261019-223917-609.tifxyz": {
+    "satisfied_area": 351600.0,
+    "frozen_area": 424800.0,
+    "present": true
+   },
+   "band-seed587742-20261019-223000-540.tifxyz": {
+    "satisfied_area": 376400.0,
+    "frozen_area": 519200.0,
+    "present": true
+   },
+   "band-seed588946-20261019-224010-074.tifxyz": {
+    "satisfied_area": 526800.0,
+    "frozen_area": 664400.0,
+    "present": true
+   },
+   "band-seed592330-20261019-223848-657.tifxyz": {
+    "satisfied_area": 13600.0,
+    "frozen_area": 21200.0,
+    "present": true
+   },
+   "band-seed59507-20261019-222940-728.tifxyz": {
+    "satisfied_area": 180800.0,
+    "frozen_area": 556800.0,
+    "present": true
+   },
+   "band-seed597442-20261019-224023-189.tifxyz": {
+    "satisfied_area": 87200.0,
+    "frozen_area": 438800.0,
+    "present": true
+   },
+   "band-seed598215-20261019-224200-047.tifxyz": {
+    "satisfied_area": 142400.0,
+    "frozen_area": 158000.0,
+    "present": true
+   },
+   "band-seed601005-20261019-223643-327.tifxyz": {
+    "satisfied_area": 34800.0,
+    "frozen_area": 54800.0,
+    "present": true
+   },
+   "band-seed602233-20261019-223610-273.tifxyz": {
+    "satisfied_area": 228400.0,
+    "frozen_area": 314800.0,
+    "present": true
+   },
+   "band-seed610025-20261019-223939-538.tifxyz": {
+    "satisfied_area": 74800.0,
+    "frozen_area": 82400.0,
+    "present": true
+   },
+   "band-seed613698-20261019-222751-697.tifxyz": {
+    "satisfied_area": 46000.0,
+    "frozen_area": 307200.0,
+    "present": true
+   },
+   "band-seed61622-20261019-222941-731.tifxyz": {
+    "satisfied_area": 192000.0,
+    "frozen_area": 310000.0,
+    "present": true
+   },
+   "band-seed617534-20261019-223227-210.tifxyz": {
+    "satisfied_area": 62800.0,
+    "frozen_area": 148400.0,
+    "present": true
+   },
+   "band-seed6185-20261019-224156-292.tifxyz": {
+    "satisfied_area": 4800.0,
+    "frozen_area": 6400.0,
+    "present": true
+   },
+   "band-seed618684-20261019-223037-799.tifxyz": {
+    "satisfied_area": 107200.0,
+    "frozen_area": 186800.0,
+    "present": true
+   },
+   "band-seed620957-20261019-222853-045.tifxyz": {
+    "satisfied_area": 110800.0,
+    "frozen_area": 115200.0,
+    "present": true
+   },
+   "band-seed629819-20261019-223907-618.tifxyz": {
+    "satisfied_area": 594800.0,
+    "frozen_area": 599600.0,
+    "present": true
+   },
+   "band-seed631530-20261019-222936-892.tifxyz": {
+    "satisfied_area": 511200.0,
+    "frozen_area": 584000.0,
+    "present": true
+   },
+   "band-seed638977-20261019-222803-099.tifxyz": {
+    "satisfied_area": 68400.0,
+    "frozen_area": 183600.0,
+    "present": true
+   },
+   "band-seed64264-20261019-223237-541.tifxyz": {
+    "satisfied_area": 554400.0,
+    "frozen_area": 614000.0,
+    "present": true
+   },
+   "band-seed645311-20261019-223118-270.tifxyz": {
+    "satisfied_area": 55200.0,
+    "frozen_area": 69200.0,
+    "present": true
+   },
+   "band-seed647285-20261019-223021-648.tifxyz": {
+    "satisfied_area": 166800.0,
+    "frozen_area": 240000.0,
+    "present": true
+   },
+   "band-seed647624-20261019-222901-136.tifxyz": {
+    "satisfied_area": 112000.0,
+    "frozen_area": 610800.0,
+    "present": true
+   },
+   "band-seed659855-20261019-223637-288.tifxyz": {
+    "satisfied_area": 3600.0,
+    "frozen_area": 29200.0,
+    "present": true
+   },
+   "band-seed670187-20261019-222754-021.tifxyz": {
+    "satisfied_area": 569200.0,
+    "frozen_area": 636000.0,
+    "present": true
+   },
+   "band-seed67284-20261019-223414-647.tifxyz": {
+    "satisfied_area": 88000.0,
+    "frozen_area": 211200.0,
+    "present": true
+   },
+   "band-seed677169-20261019-222955-583.tifxyz": {
+    "satisfied_area": 128000.0,
+    "frozen_area": 315200.0,
+    "present": true
+   },
+   "band-seed67785-20261019-224134-293.tifxyz": {
+    "satisfied_area": 327600.0,
+    "frozen_area": 390000.0,
+    "present": true
+   },
+   "band-seed680272-20261019-222947-941.tifxyz": {
+    "satisfied_area": 137600.0,
+    "frozen_area": 367600.0,
+    "present": true
+   },
+   "band-seed682081-20261019-222722-469.tifxyz": {
+    "satisfied_area": 251600.0,
+    "frozen_area": 362400.0,
+    "present": true
+   },
+   "band-seed686088-20261019-223946-425.tifxyz": {
+    "satisfied_area": 262000.0,
+    "frozen_area": 530000.0,
+    "present": true
+   },
+   "band-seed687121-20261019-223446-627.tifxyz": {
+    "satisfied_area": 93600.0,
+    "frozen_area": 200800.0,
+    "present": true
+   },
+   "band-seed689272-20261019-223816-592.tifxyz": {
+    "satisfied_area": 576400.0,
+    "frozen_area": 577600.0,
+    "present": true
+   },
+   "band-seed68937-20261019-223248-822.tifxyz": {
+    "satisfied_area": 89600.0,
+    "frozen_area": 208800.0,
+    "present": true
+   },
+   "band-seed69074-20261019-223755-462.tifxyz": {
+    "satisfied_area": 36400.0,
+    "frozen_area": 135200.0,
+    "present": true
+   },
+   "band-seed693383-20261019-222908-770.tifxyz": {
+    "satisfied_area": 24000.0,
+    "frozen_area": 32400.0,
+    "present": true
+   },
+   "band-seed694370-20261019-222732-831.tifxyz": {
+    "satisfied_area": 80400.0,
+    "frozen_area": 366400.0,
+    "present": true
+   },
+   "band-seed697982-20261019-222810-190.tifxyz": {
+    "satisfied_area": 460000.0,
+    "frozen_area": 580000.0,
+    "present": true
+   },
+   "band-seed699342-20261019-224114-927.tifxyz": {
+    "satisfied_area": 310800.0,
+    "frozen_area": 336000.0,
+    "present": true
+   },
+   "band-seed706481-20261019-222753-040.tifxyz": {
+    "satisfied_area": 60000.0,
+    "frozen_area": 131600.0,
+    "present": true
+   },
+   "band-seed70869-20261019-223936-828.tifxyz": {
+    "satisfied_area": 652800.0,
+    "frozen_area": 760000.0,
+    "present": true
+   },
+   "band-seed70898-20261019-223430-321.tifxyz": {
+    "satisfied_area": 680800.0,
+    "frozen_area": 720000.0,
+    "present": true
+   },
+   "band-seed714501-20261019-223317-741.tifxyz": {
+    "satisfied_area": 5200.0,
+    "frozen_area": 8000.0,
+    "present": true
+   },
+   "band-seed71960-20261019-222854-129.tifxyz": {
+    "satisfied_area": 20400.0,
+    "frozen_area": 34800.0,
+    "present": true
+   },
+   "band-seed719716-20261019-223844-597.tifxyz": {
+    "satisfied_area": 28800.0,
+    "frozen_area": 94000.0,
+    "present": true
+   },
+   "band-seed724432-20261019-223623-770.tifxyz": {
+    "satisfied_area": 18400.0,
+    "frozen_area": 18400.0,
+    "present": true
+   },
+   "band-seed725933-20261019-223001-040.tifxyz": {
+    "satisfied_area": 130400.0,
+    "frozen_area": 728000.0,
+    "present": true
+   },
+   "band-seed73320-20261019-223250-993.tifxyz": {
+    "satisfied_area": 1600.0,
+    "frozen_area": 15600.0,
+    "present": true
+   },
+   "band-seed735639-20261019-222730-894.tifxyz": {
+    "satisfied_area": 217200.0,
+    "frozen_area": 479600.0,
+    "present": true
+   },
+   "band-seed73994-20261019-223117-607.tifxyz": {
+    "satisfied_area": 153200.0,
+    "frozen_area": 211600.0,
+    "present": true
+   },
+   "band-seed74222-20261019-223707-769.tifxyz": {
+    "satisfied_area": 558000.0,
+    "frozen_area": 608800.0,
+    "present": true
+   },
+   "band-seed74495-20261019-224147-616.tifxyz": {
+    "satisfied_area": 155200.0,
+    "frozen_area": 502000.0,
+    "present": true
+   },
+   "band-seed744950-20261019-223339-524.tifxyz": {
+    "satisfied_area": 282800.0,
+    "frozen_area": 445200.0,
+    "present": true
+   },
+   "band-seed747754-20261019-223754-112.tifxyz": {
+    "satisfied_area": 247200.0,
+    "frozen_area": 343600.0,
+    "present": true
+   },
+   "band-seed750681-20261019-224109-804.tifxyz": {
+    "satisfied_area": 4800.0,
+    "frozen_area": 6800.0,
+    "present": true
+   },
+   "band-seed754207-20261019-223434-278.tifxyz": {
+    "satisfied_area": 188400.0,
+    "frozen_area": 193600.0,
+    "present": true
+   },
+   "band-seed754514-20261019-222848-803.tifxyz": {
+    "satisfied_area": 170000.0,
+    "frozen_area": 235200.0,
+    "present": true
+   },
+   "band-seed757500-20261019-223641-448.tifxyz": {
+    "satisfied_area": 624800.0,
+    "frozen_area": 677200.0,
+    "present": true
+   },
+   "band-seed76179-20261019-224041-062.tifxyz": {
+    "satisfied_area": 360800.0,
+    "frozen_area": 386400.0,
+    "present": true
+   },
+   "band-seed76464-20261019-224122-202.tifxyz": {
+    "satisfied_area": 154000.0,
+    "frozen_area": 272800.0,
+    "present": true
+   },
+   "band-seed766647-20261019-223252-868.tifxyz": {
+    "satisfied_area": 68400.0,
+    "frozen_area": 120000.0,
+    "present": true
+   },
+   "band-seed774475-20261019-223240-409.tifxyz": {
+    "satisfied_area": 37200.0,
+    "frozen_area": 61600.0,
+    "present": true
+   },
+   "band-seed77612-20261019-223850-173.tifxyz": {
+    "satisfied_area": 714800.0,
+    "frozen_area": 744000.0,
+    "present": true
+   },
+   "band-seed77650-20261019-223130-144.tifxyz": {
+    "satisfied_area": 398400.0,
+    "frozen_area": 549200.0,
+    "present": true
+   },
+   "band-seed77665-20261019-222834-818.tifxyz": {
+    "satisfied_area": 351600.0,
+    "frozen_area": 408400.0,
+    "present": true
+   },
+   "band-seed78216-20261019-224225-118.tifxyz": {
+    "satisfied_area": 283200.0,
+    "frozen_area": 307600.0,
+    "present": true
+   },
+   "band-seed788032-20261019-223721-187.tifxyz": {
+    "satisfied_area": 266000.0,
+    "frozen_area": 452400.0,
+    "present": true
+   },
+   "band-seed78959-20261019-224016-106.tifxyz": {
+    "satisfied_area": 658400.0,
+    "frozen_area": 702800.0,
+    "present": true
+   },
+   "band-seed793004-20261019-223917-666.tifxyz": {
+    "satisfied_area": 426400.0,
+    "frozen_area": 484000.0,
+    "present": true
+   },
+   "band-seed799180-20261019-223324-805.tifxyz": {
+    "satisfied_area": 20800.0,
+    "frozen_area": 28400.0,
+    "present": true
+   },
+   "band-seed80749-20261019-223347-991.tifxyz": {
+    "satisfied_area": 350400.0,
+    "frozen_area": 735200.0,
+    "present": true
+   },
+   "band-seed810081-20261019-223308-120.tifxyz": {
+    "satisfied_area": 4000.0,
+    "frozen_area": 6800.0,
+    "present": true
+   },
+   "band-seed81531-20261019-223709-096.tifxyz": {
+    "satisfied_area": 19200.0,
+    "frozen_area": 27200.0,
+    "present": true
+   },
+   "band-seed81558-20261019-223032-484.tifxyz": {
+    "satisfied_area": 496800.0,
+    "frozen_area": 562000.0,
+    "present": true
+   },
+   "band-seed816628-20261019-223657-555.tifxyz": {
+    "satisfied_area": 16000.0,
+    "frozen_area": 16000.0,
+    "present": true
+   },
+   "band-seed821781-20261019-222930-721.tifxyz": {
+    "satisfied_area": 274000.0,
+    "frozen_area": 372800.0,
+    "present": true
+   },
+   "band-seed822814-20261019-223723-820.tifxyz": {
+    "satisfied_area": 137200.0,
+    "frozen_area": 252800.0,
+    "present": true
+   },
+   "band-seed82296-20261019-224248-021.tifxyz": {
+    "satisfied_area": 20000.0,
+    "frozen_area": 20000.0,
+    "present": true
+   },
+   "band-seed82390-20261019-222727-300.tifxyz": {
+    "satisfied_area": 94400.0,
+    "frozen_area": 197200.0,
+    "present": true
+   },
+   "band-seed855173-20261019-223705-021.tifxyz": {
+    "satisfied_area": 16800.0,
+    "frozen_area": 209200.0,
+    "present": true
+   },
+   "band-seed8615-20261019-223544-975.tifxyz": {
+    "satisfied_area": 0.0,
+    "frozen_area": 8000.0,
+    "present": true
+   },
+   "band-seed86526-20261019-223420-146.tifxyz": {
+    "satisfied_area": 142400.0,
+    "frozen_area": 548800.0,
+    "present": true
+   },
+   "band-seed87033-20261019-222917-068.tifxyz": {
+    "satisfied_area": 383200.0,
+    "frozen_area": 392800.0,
+    "present": true
+   },
+   "band-seed877190-20261019-224204-748.tifxyz": {
+    "satisfied_area": 17200.0,
+    "frozen_area": 18000.0,
+    "present": true
+   },
+   "band-seed89314-20261019-223633-860.tifxyz": {
+    "satisfied_area": 427600.0,
+    "frozen_area": 550400.0,
+    "present": true
+   },
+   "band-seed92868-20261019-223546-754.tifxyz": {
+    "satisfied_area": 70800.0,
+    "frozen_area": 75200.0,
+    "present": true
+   },
+   "band-seed954001-20261019-223415-926.tifxyz": {
+    "satisfied_area": 110400.0,
+    "frozen_area": 203600.0,
+    "present": true
+   },
+   "band-seed95660-20261019-222914-708.tifxyz": {
+    "satisfied_area": 97600.0,
+    "frozen_area": 103200.0,
+    "present": true
+   },
+   "band-seed961525-20261019-223124-750.tifxyz": {
+    "satisfied_area": 53200.0,
+    "frozen_area": 268400.0,
+    "present": true
+   },
+   "band-seed967815-20261019-223340-247.tifxyz": {
+    "satisfied_area": 11600.0,
+    "frozen_area": 81600.0,
+    "present": true
+   },
+   "band-seed969069-20261019-224016-832.tifxyz": {
+    "satisfied_area": 195600.0,
+    "frozen_area": 371200.0,
+    "present": true
+   },
+   "band-seed969078-20261019-223610-702.tifxyz": {
+    "satisfied_area": 35600.0,
+    "frozen_area": 213600.0,
+    "present": true
+   },
+   "band-seed969643-20261019-222734-621.tifxyz": {
+    "satisfied_area": 86400.0,
+    "frozen_area": 100000.0,
+    "present": true
+   },
+   "band-seed97005-20261019-224015-062.tifxyz": {
+    "satisfied_area": 601600.0,
+    "frozen_area": 661600.0,
+    "present": true
+   },
+   "band-seed970526-20261019-224016-126.tifxyz": {
+    "satisfied_area": 111200.0,
+    "frozen_area": 114800.0,
+    "present": true
+   },
+   "band-seed975514-20261019-222924-426.tifxyz": {
+    "satisfied_area": 24000.0,
+    "frozen_area": 384400.0,
+    "present": true
+   }
+  },
+  "missing": 0,
+  "fraction": 0.7139394331146376
+ },
+ "anchors_train": {
+  "records_file": "/scratch/fr/B2/D/work/s1_trim/anchors_train_records.json",
+  "records_sha256": "626893fe1cf4833b4decdaa4cd7b46e0d9439450f8f40a93a7c26f95832337f7",
+  "fibers": {
+   "dj_20260810T113807458_000001.json": {
+    "records": 376,
+    "outside_z": 0,
+    "evaluated": 376,
+    "off": 23,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260810T130246774_000002.json": {
+    "records": 86,
+    "outside_z": 0,
+    "evaluated": 86,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260810T143258026_000003.json": {
+    "records": 52,
+    "outside_z": 0,
+    "evaluated": 52,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260810T144059833_000004.json": {
+    "records": 232,
+    "outside_z": 0,
+    "evaluated": 232,
+    "off": 13,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260810T173331897_000005.json": {
+    "records": 42,
+    "outside_z": 0,
+    "evaluated": 42,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260810T180232302_000006.json": {
+    "records": 174,
+    "outside_z": 103,
+    "evaluated": 71,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260810T205839715_000007.json": {
+    "records": 372,
+    "outside_z": 0,
+    "evaluated": 372,
+    "off": 3,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260828T133213319_000008.json": {
+    "records": 362,
+    "outside_z": 0,
+    "evaluated": 362,
+    "off": 3,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260901T132148373_000011.json": {
+    "records": 362,
+    "outside_z": 0,
+    "evaluated": 362,
+    "off": 9,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260901T142101013_000013.json": {
+    "records": 372,
+    "outside_z": 0,
+    "evaluated": 372,
+    "off": 8,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260923T173510189_000015.json": {
+    "records": 169,
+    "outside_z": 99,
+    "evaluated": 70,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20260923T180418957_000016.json": {
+    "records": 177,
+    "outside_z": 108,
+    "evaluated": 69,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261019T162826995_000017.json": {
+    "records": 61,
+    "outside_z": 0,
+    "evaluated": 61,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261019T164214575_000018.json": {
+    "records": 139,
+    "outside_z": 68,
+    "evaluated": 71,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261019T165744303_000019.json": {
+    "records": 63,
+    "outside_z": 63,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261019T171637323_000021.json": {
+    "records": 230,
+    "outside_z": 0,
+    "evaluated": 230,
+    "off": 18,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261019T171637323_000022.json": {
+    "records": 62,
+    "outside_z": 26,
+    "evaluated": 36,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T104050414_000023.json": {
+    "records": 116,
+    "outside_z": 116,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T104330336_000024.json": {
+    "records": 170,
+    "outside_z": 100,
+    "evaluated": 70,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T105336339_000025.json": {
+    "records": 86,
+    "outside_z": 86,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T105707680_000026.json": {
+    "records": 95,
+    "outside_z": 78,
+    "evaluated": 17,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T110330833_000027.json": {
+    "records": 167,
+    "outside_z": 96,
+    "evaluated": 71,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T172947429_000029.json": {
+    "records": 177,
+    "outside_z": 0,
+    "evaluated": 177,
+    "off": 4,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T181251358_000030.json": {
+    "records": 343,
+    "outside_z": 343,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261020T181251358_000031.json": {
+    "records": 68,
+    "outside_z": 68,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261021T162300637_000033.json": {
+    "records": 298,
+    "outside_z": 298,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261021T171014367_000034.json": {
+    "records": 52,
+    "outside_z": 0,
+    "evaluated": 52,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261021T172347931_000035.json": {
+    "records": 31,
+    "outside_z": 0,
+    "evaluated": 31,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261021T180543008_000038.json": {
+    "records": 35,
+    "outside_z": 35,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261021T180728527_000039.json": {
+    "records": 20,
+    "outside_z": 20,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T103826340_000040.json": {
+    "records": 176,
+    "outside_z": 107,
+    "evaluated": 69,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T104237390_000041.json": {
+    "records": 115,
+    "outside_z": 115,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T110502312_000042.json": {
+    "records": 352,
+    "outside_z": 0,
+    "evaluated": 352,
+    "off": 12,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T112114260_000043.json": {
+    "records": 39,
+    "outside_z": 0,
+    "evaluated": 39,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T132938878_000045.json": {
+    "records": 37,
+    "outside_z": 22,
+    "evaluated": 15,
+    "off": 15,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T133246051_000046.json": {
+    "records": 24,
+    "outside_z": 0,
+    "evaluated": 24,
+    "off": 24,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T133535557_000047.json": {
+    "records": 25,
+    "outside_z": 0,
+    "evaluated": 25,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T135035934_000048.json": {
+    "records": 110,
+    "outside_z": 39,
+    "evaluated": 71,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T140224878_000049.json": {
+    "records": 150,
+    "outside_z": 0,
+    "evaluated": 150,
+    "off": 13,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T141443443_000050.json": {
+    "records": 165,
+    "outside_z": 93,
+    "evaluated": 72,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T142626898_000051.json": {
+    "records": 33,
+    "outside_z": 33,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T152714932_000052.json": {
+    "records": 34,
+    "outside_z": 12,
+    "evaluated": 22,
+    "off": 22,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T154420428_000053.json": {
+    "records": 22,
+    "outside_z": 0,
+    "evaluated": 22,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T154755059_000054.json": {
+    "records": 112,
+    "outside_z": 63,
+    "evaluated": 49,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T181520615_000056.json": {
+    "records": 15,
+    "outside_z": 0,
+    "evaluated": 15,
+    "off": 15,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T181520615_000057.json": {
+    "records": 5,
+    "outside_z": 0,
+    "evaluated": 5,
+    "off": 5,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T142945660_000058.json": {
+    "records": 68,
+    "outside_z": 68,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T145103619_000059.json": {
+    "records": 21,
+    "outside_z": 21,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T145249162_000060.json": {
+    "records": 28,
+    "outside_z": 28,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T145444243_000061.json": {
+    "records": 17,
+    "outside_z": 17,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T145612415_000062.json": {
+    "records": 24,
+    "outside_z": 24,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T145851782_000063.json": {
+    "records": 17,
+    "outside_z": 17,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T151918660_000064.json": {
+    "records": 16,
+    "outside_z": 16,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T153643874_000066.json": {
+    "records": 151,
+    "outside_z": 79,
+    "evaluated": 72,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T193623205_000068.json": {
+    "records": 170,
+    "outside_z": 98,
+    "evaluated": 72,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T193623205_000069.json": {
+    "records": 195,
+    "outside_z": 195,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261026T202714166_000070.json": {
+    "records": 106,
+    "outside_z": 0,
+    "evaluated": 106,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261027T135600344_000071.json": {
+    "records": 137,
+    "outside_z": 78,
+    "evaluated": 59,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261027T143238982_000073.json": {
+    "records": 108,
+    "outside_z": 108,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261030T134559704_000076.json": {
+    "records": 62,
+    "outside_z": 0,
+    "evaluated": 62,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261030T135907675_000077.json": {
+    "records": 178,
+    "outside_z": 178,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261030T141239617_000078.json": {
+    "records": 139,
+    "outside_z": 68,
+    "evaluated": 71,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261030T144930674_000079.json": {
+    "records": 228,
+    "outside_z": 0,
+    "evaluated": 228,
+    "off": 6,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261030T151603119_000080.json": {
+    "records": 272,
+    "outside_z": 0,
+    "evaluated": 272,
+    "off": 16,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261030T152652481_000081.json": {
+    "records": 174,
+    "outside_z": 102,
+    "evaluated": 72,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261030T160629758_000082.json": {
+    "records": 182,
+    "outside_z": 182,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260820T222924914_000021.json": {
+    "records": 118,
+    "outside_z": 45,
+    "evaluated": 73,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260820T233725076_000022.json": {
+    "records": 56,
+    "outside_z": 0,
+    "evaluated": 56,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260821T032200792_000026.json": {
+    "records": 181,
+    "outside_z": 112,
+    "evaluated": 69,
+    "off": 23,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260821T164641854_000031.json": {
+    "records": 145,
+    "outside_z": 78,
+    "evaluated": 67,
+    "off": 9,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260822T031655516_000055.json": {
+    "records": 24,
+    "outside_z": 24,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260822T032335476_000056.json": {
+    "records": 367,
+    "outside_z": 367,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260822T164832186_000062.json": {
+    "records": 35,
+    "outside_z": 35,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260822T193333844_000065.json": {
+    "records": 198,
+    "outside_z": 0,
+    "evaluated": 198,
+    "off": 4,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260824T164423720_000066.json": {
+    "records": 4,
+    "outside_z": 0,
+    "evaluated": 4,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260824T193809246_000073.json": {
+    "records": 174,
+    "outside_z": 107,
+    "evaluated": 67,
+    "off": 8,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T202755960_000079.json": {
+    "records": 31,
+    "outside_z": 31,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T203105897_000080.json": {
+    "records": 8,
+    "outside_z": 8,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T203259512_000081.json": {
+    "records": 6,
+    "outside_z": 6,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T203519534_000082.json": {
+    "records": 10,
+    "outside_z": 10,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T203706586_000083.json": {
+    "records": 31,
+    "outside_z": 31,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T204209853_000084.json": {
+    "records": 8,
+    "outside_z": 8,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T204610173_000085.json": {
+    "records": 94,
+    "outside_z": 94,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T205717634_000088.json": {
+    "records": 29,
+    "outside_z": 0,
+    "evaluated": 29,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T210248704_000089.json": {
+    "records": 22,
+    "outside_z": 22,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T210601020_000090.json": {
+    "records": 29,
+    "outside_z": 0,
+    "evaluated": 29,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T210734897_000091.json": {
+    "records": 5,
+    "outside_z": 0,
+    "evaluated": 5,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T211854651_000094.json": {
+    "records": 26,
+    "outside_z": 9,
+    "evaluated": 17,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T212056579_000095.json": {
+    "records": 19,
+    "outside_z": 19,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T212716727_000097.json": {
+    "records": 27,
+    "outside_z": 0,
+    "evaluated": 27,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261019T194802921_000102.json": {
+    "records": 222,
+    "outside_z": 0,
+    "evaluated": 222,
+    "off": 4,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261019T200142954_000103.json": {
+    "records": 305,
+    "outside_z": 305,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261019T222901140_000105.json": {
+    "records": 364,
+    "outside_z": 0,
+    "evaluated": 364,
+    "off": 30,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261019T222901140_000106.json": {
+    "records": 327,
+    "outside_z": 0,
+    "evaluated": 327,
+    "off": 11,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261019T231201285_000107.json": {
+    "records": 42,
+    "outside_z": 0,
+    "evaluated": 42,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261009T100840116_000001.json": {
+    "records": 34,
+    "outside_z": 34,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T050846234_000002.json": {
+    "records": 10,
+    "outside_z": 0,
+    "evaluated": 10,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T052354517_000003.json": {
+    "records": 33,
+    "outside_z": 10,
+    "evaluated": 23,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T060702388_000004.json": {
+    "records": 369,
+    "outside_z": 369,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T072842175_000006.json": {
+    "records": 160,
+    "outside_z": 0,
+    "evaluated": 160,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T080610223_000008.json": {
+    "records": 114,
+    "outside_z": 0,
+    "evaluated": 114,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T082923030_000009.json": {
+    "records": 165,
+    "outside_z": 96,
+    "evaluated": 69,
+    "off": 3,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T085409386_000010.json": {
+    "records": 369,
+    "outside_z": 0,
+    "evaluated": 369,
+    "off": 31,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T094048959_000011.json": {
+    "records": 150,
+    "outside_z": 79,
+    "evaluated": 71,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T100347204_000012.json": {
+    "records": 364,
+    "outside_z": 329,
+    "evaluated": 35,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T053536230_000013.json": {
+    "records": 106,
+    "outside_z": 36,
+    "evaluated": 70,
+    "off": 10,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T055156369_000014.json": {
+    "records": 116,
+    "outside_z": 116,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T060711857_000015.json": {
+    "records": 164,
+    "outside_z": 93,
+    "evaluated": 71,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T062111148_000016.json": {
+    "records": 89,
+    "outside_z": 89,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T070107500_000017.json": {
+    "records": 160,
+    "outside_z": 89,
+    "evaluated": 71,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T072249252_000018.json": {
+    "records": 28,
+    "outside_z": 28,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T072800334_000019.json": {
+    "records": 27,
+    "outside_z": 27,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T074017953_000020.json": {
+    "records": 174,
+    "outside_z": 104,
+    "evaluated": 70,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T080333587_000021.json": {
+    "records": 46,
+    "outside_z": 46,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T082929647_000023.json": {
+    "records": 144,
+    "outside_z": 144,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T090421254_000024.json": {
+    "records": 93,
+    "outside_z": 24,
+    "evaluated": 69,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T092358148_000025.json": {
+    "records": 9,
+    "outside_z": 9,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T094642960_000026.json": {
+    "records": 46,
+    "outside_z": 0,
+    "evaluated": 46,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T095553471_000027.json": {
+    "records": 56,
+    "outside_z": 10,
+    "evaluated": 46,
+    "off": 19,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T051024766_000028.json": {
+    "records": 81,
+    "outside_z": 81,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T052523142_000029.json": {
+    "records": 68,
+    "outside_z": 68,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T053045556_000030.json": {
+    "records": 54,
+    "outside_z": 54,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T053827877_000031.json": {
+    "records": 37,
+    "outside_z": 37,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T054454708_000032.json": {
+    "records": 49,
+    "outside_z": 49,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T060251289_000034.json": {
+    "records": 27,
+    "outside_z": 27,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T070715152_000035.json": {
+    "records": 71,
+    "outside_z": 71,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T071541855_000036.json": {
+    "records": 171,
+    "outside_z": 100,
+    "evaluated": 71,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T081359359_000038.json": {
+    "records": 54,
+    "outside_z": 54,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T083840104_000039.json": {
+    "records": 60,
+    "outside_z": 2,
+    "evaluated": 58,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T085023944_000040.json": {
+    "records": 50,
+    "outside_z": 12,
+    "evaluated": 38,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T090229736_000042.json": {
+    "records": 167,
+    "outside_z": 98,
+    "evaluated": 69,
+    "off": 3,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T091006643_000043.json": {
+    "records": 134,
+    "outside_z": 64,
+    "evaluated": 70,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T094820592_000045.json": {
+    "records": 132,
+    "outside_z": 62,
+    "evaluated": 70,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T051629710_000047.json": {
+    "records": 369,
+    "outside_z": 369,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T064229132_000048.json": {
+    "records": 146,
+    "outside_z": 76,
+    "evaluated": 70,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T065431729_000049.json": {
+    "records": 157,
+    "outside_z": 87,
+    "evaluated": 70,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T070224501_000050.json": {
+    "records": 65,
+    "outside_z": 65,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T074932873_000054.json": {
+    "records": 129,
+    "outside_z": 61,
+    "evaluated": 68,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T081825174_000055.json": {
+    "records": 142,
+    "outside_z": 68,
+    "evaluated": 74,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T083225608_000056.json": {
+    "records": 359,
+    "outside_z": 0,
+    "evaluated": 359,
+    "off": 7,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T085630589_000057.json": {
+    "records": 271,
+    "outside_z": 271,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T091715075_000058.json": {
+    "records": 243,
+    "outside_z": 0,
+    "evaluated": 243,
+    "off": 11,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T092210781_000059.json": {
+    "records": 40,
+    "outside_z": 40,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T092444102_000060.json": {
+    "records": 75,
+    "outside_z": 5,
+    "evaluated": 70,
+    "off": 3,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T051543584_000062.json": {
+    "records": 142,
+    "outside_z": 69,
+    "evaluated": 73,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T060947844_000063.json": {
+    "records": 153,
+    "outside_z": 84,
+    "evaluated": 69,
+    "off": 12,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T064537639_000064.json": {
+    "records": 142,
+    "outside_z": 0,
+    "evaluated": 142,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T070813200_000065.json": {
+    "records": 206,
+    "outside_z": 190,
+    "evaluated": 16,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T072318360_000066.json": {
+    "records": 42,
+    "outside_z": 42,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T073118915_000067.json": {
+    "records": 162,
+    "outside_z": 162,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T075741451_000069.json": {
+    "records": 357,
+    "outside_z": 357,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T100557808_000072.json": {
+    "records": 72,
+    "outside_z": 57,
+    "evaluated": 15,
+    "off": 15,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T052444952_000074.json": {
+    "records": 62,
+    "outside_z": 3,
+    "evaluated": 59,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T054115492_000075.json": {
+    "records": 17,
+    "outside_z": 0,
+    "evaluated": 17,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T054615141_000076.json": {
+    "records": 33,
+    "outside_z": 12,
+    "evaluated": 21,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T071250251_000078.json": {
+    "records": 30,
+    "outside_z": 0,
+    "evaluated": 30,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T072249003_000079.json": {
+    "records": 93,
+    "outside_z": 23,
+    "evaluated": 70,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T073444282_000080.json": {
+    "records": 222,
+    "outside_z": 0,
+    "evaluated": 222,
+    "off": 10,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T074716909_000081.json": {
+    "records": 77,
+    "outside_z": 16,
+    "evaluated": 61,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T090313830_000084.json": {
+    "records": 74,
+    "outside_z": 14,
+    "evaluated": 60,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T091818346_000085.json": {
+    "records": 32,
+    "outside_z": 9,
+    "evaluated": 23,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261019T092602793_000086.json": {
+    "records": 90,
+    "outside_z": 22,
+    "evaluated": 68,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T051705616_000089.json": {
+    "records": 132,
+    "outside_z": 61,
+    "evaluated": 71,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T054929715_000090.json": {
+    "records": 169,
+    "outside_z": 102,
+    "evaluated": 67,
+    "off": 2,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T060604707_000091.json": {
+    "records": 313,
+    "outside_z": 313,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T063537793_000092.json": {
+    "records": 40,
+    "outside_z": 40,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T070956708_000095.json": {
+    "records": 97,
+    "outside_z": 27,
+    "evaluated": 70,
+    "off": 11,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T071743443_000096.json": {
+    "records": 104,
+    "outside_z": 34,
+    "evaluated": 70,
+    "off": 10,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T074957224_000098.json": {
+    "records": 75,
+    "outside_z": 16,
+    "evaluated": 59,
+    "off": 1,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T081306560_000101.json": {
+    "records": 41,
+    "outside_z": 18,
+    "evaluated": 23,
+    "off": 6,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T083954894_000102.json": {
+    "records": 87,
+    "outside_z": 18,
+    "evaluated": 69,
+    "off": 4,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T112237109_000104.json": {
+    "records": 86,
+    "outside_z": 81,
+    "evaluated": 5,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   }
+  },
+  "n_fibers": 112,
+  "evaluated": 10826,
+  "off": 495,
+  "rejected": 0,
+  "nonfinite": 0,
+  "outside_z": 10104,
+  "equal_fiber_off_rate": 0.08841145078158344,
+  "pooled_off_rate": 0.04572325882135599,
+  "correct_fraction": 0.954276741178644,
+  "legacy_median_centred": 0.8294845741732866
+ },
+ "anchors_held": {
+  "records_file": "/scratch/fr/B2/D/work/s1_trim/anchors_held_records.json",
+  "records_sha256": "b57ca4a8a623c8a069c4a9ef77371ba1ba922cbab8245ff0f19c652d59634915",
+  "fibers": {
+   "dj_20260901T161301263_000014.json": {
+    "records": 371,
+    "outside_z": 0,
+    "evaluated": 371,
+    "off": 31,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261021T161111211_000032.json": {
+    "records": 196,
+    "outside_z": 0,
+    "evaluated": 196,
+    "off": 23,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261021T172922352_000036.json": {
+    "records": 354,
+    "outside_z": 0,
+    "evaluated": 354,
+    "off": 48,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "dj_20261022T112602488_000044.json": {
+    "records": 71,
+    "outside_z": 14,
+    "evaluated": 57,
+    "off": 25,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20260820T151152927_000020.json": {
+    "records": 157,
+    "outside_z": 0,
+    "evaluated": 157,
+    "off": 25,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T211547317_000093.json": {
+    "records": 42,
+    "outside_z": 42,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261014T212252875_000096.json": {
+    "records": 45,
+    "outside_z": 9,
+    "evaluated": 36,
+    "off": 9,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "kb_20261019T182355177_000101.json": {
+    "records": 133,
+    "outside_z": 62,
+    "evaluated": 71,
+    "off": 29,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261012T064223338_000005.json": {
+    "records": 152,
+    "outside_z": 81,
+    "evaluated": 71,
+    "off": 27,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261013T082112091_000022.json": {
+    "records": 20,
+    "outside_z": 20,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T055552490_000033.json": {
+    "records": 21,
+    "outside_z": 21,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T074939731_000037.json": {
+    "records": 108,
+    "outside_z": 108,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T091434689_000044.json": {
+    "records": 260,
+    "outside_z": 260,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261014T095124662_000046.json": {
+    "records": 159,
+    "outside_z": 87,
+    "evaluated": 72,
+    "off": 7,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T071645041_000052.json": {
+    "records": 148,
+    "outside_z": 76,
+    "evaluated": 72,
+    "off": 11,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261015T092618871_000061.json": {
+    "records": 271,
+    "outside_z": 271,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T073323561_000068.json": {
+    "records": 173,
+    "outside_z": 173,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T084726310_000070.json": {
+    "records": 311,
+    "outside_z": 311,
+    "evaluated": 0,
+    "off": 0,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261016T092817272_000071.json": {
+    "records": 178,
+    "outside_z": 109,
+    "evaluated": 69,
+    "off": 4,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T065435715_000093.json": {
+    "records": 168,
+    "outside_z": 100,
+    "evaluated": 68,
+    "off": 22,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T070106089_000094.json": {
+    "records": 82,
+    "outside_z": 13,
+    "evaluated": 69,
+    "off": 15,
+    "rejected": 0,
+    "nonfinite": 0
+   },
+   "lt_20261020T094920047_000103.json": {
+    "records": 102,
+    "outside_z": 34,
+    "evaluated": 68,
+    "off": 25,
+    "rejected": 0,
+    "nonfinite": 0
+   }
+  },
+  "n_fibers": 14,
+  "evaluated": 1731,
+  "off": 301,
+  "rejected": 0,
+  "nonfinite": 0,
+  "outside_z": 1791,
+  "equal_fiber_off_rate": 0.22782867531499032,
+  "pooled_off_rate": 0.17388792605430387,
+  "correct_fraction": 0.8261120739456962,
+  "legacy_median_centred": 0.7186597342576545
+ }
+}

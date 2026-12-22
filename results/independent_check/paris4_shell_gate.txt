@@ -1,0 +1,4 @@
+median distance between shell rows 20.0
+occupied 3.0%
+shell_min_confidence 0.25: used 19.4% of relative pairs (inside the fit window only: 19.4%)
+shell_min_confidence 0.0: used 99.3% of relative pairs (inside the fit window only: 99.3%)

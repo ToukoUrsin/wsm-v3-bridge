@@ -1,0 +1,26 @@
+== sense
+{"broken": 1590, "unclear": 168, "CW": 26, "ACW": 8}
+using CW
+== export
+{
+  "path": "/scratch/packs/PHerc0125/winding_inference",
+  "num_rays": 723732,
+  "num_crossings": 6866122,
+  "fingerprint": "6a16f8bb803fd65491b1dfceee18ca982d93881e242570fa80cad8f5d3ce8263"
+}
+== pack
+{"shell_rows": 4554, "shell_valid": 1.0, "z": [2140.0, 20352.0]}
+PHerc0125.lasagna.json
+PHerc0125_grad_mag.ome.zarr
+PHerc0125_nx.ome.zarr
+PHerc0125_ny.ome.zarr
+16G	/scratch/packs/PHerc0125/lasagna
+== loader, verify on
+LOADED {'artifact_type': 'winding_inference_crossings', 'format_version': 1, 'fingerprint': '6a16f8bb803fd65491b1dfceee18ca982d93881e242570fa80cad8f5d3ce8263', 'num_rays': 723732, 'num_crossings': 6866122} inward rays flipped by the loader 0
+== default fit
+loaded winding inference: 723,732 rays (33,852 intersect z-range [10000, 11000)), 6,866,122 crossings, 0 inward rays flipped
+shell polar table: 1321 z bins x 720 theta bins, 238320/951120 occupied (25.1%)
+step 0: loss = 704.1, umbilicus = 2.8, sym_dirichlet = 0.4, dense_normals = 35.8, dense_spacing_winding_model_relative = 11.8, dense_spacing_winding_model_density = 1.4, min_spacing = 0.0, shell_outer = 651.9
+step 200: loss = 210.9, umbilicus = 0.0, sym_dirichlet = 2.9, dense_normals = 15.1, dense_spacing_winding_model_relative = 6.4, dense_spacing_winding_model_density = 1.3, min_spacing = 0.0, shell_outer = 185.2
+EXIT 0
+FINISHED PHerc0125

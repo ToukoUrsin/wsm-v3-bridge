@@ -1,0 +1,125 @@
+mesh 20260701183129-w059-063: grid (3692, 8800), turns spanned 5.06, cell edge 5.1 voxels, sense -1.0
+mesh points 2921465
+== pub_20260701183129-w059-063: rays near mesh 141631, used 25000, pairs of consecutive hits 29181
+  turns 1: right 0.8930 of 28642, median 1.10; counts {0: 99, 1: 25577, 2: 2950, 3: 16}
+  turns 2: right 0.6377 of 472, median 1.66; counts {1: 157, 2: 301, 3: 14}
+  turns 3: right 0.2083 of 24, median 1.94; counts {1: 1, 2: 18, 3: 5}
+  turns 4: right 0.0000 of 6, median 2.29; counts {2: 5, 5: 1}
+== v3own_20260701183129-w059-063: rays near mesh 49613, used 25000, pairs of consecutive hits 15304
+  turns 1: right 0.9069 of 15140, median 1.03; counts {0: 170, 1: 13731, 2: 1227, 3: 12}
+  turns 2: right 0.5625 of 128, median 1.65; counts {1: 52, 2: 72, 3: 4}
+  turns 3: right 0.3333 of 9, median 2.33; counts {1: 1, 2: 5, 3: 3}
+== v3same_20260701183129-w059-063: rays near mesh 131299, used 25000, pairs of consecutive hits 17367
+  turns 1: right 0.9017 of 17075, median 1.02; counts {0: 250, 1: 15397, 2: 1407, 3: 21}
+  turns 2: right 0.5114 of 219, median 1.53; counts {1: 101, 2: 112, 3: 6}
+  turns 3: right 0.4545 of 11, median 2.48; counts {1: 2, 2: 4, 3: 5}
+  turns 4: right 0.0000 of 2, median 2.38; counts {2: 1, 3: 1}
+-- pub_20260701183129-w059-063:winding_inference
+pairs 28642, mean phase of the mesh -0.03 turns, concentration 0.07; all pairs right 0.8831
+  both within 0.1: 2357 pairs (8%), right 0.9593 {-1: 22, 1: 2261, 2: 74}
+  both within 0.15: 4533 pairs (16%), right 0.9543 {-2: 1, -1: 39, 1: 4326, 2: 166, 3: 1}
+  both within 0.2: 7182 pairs (25%), right 0.9435 {-2: 2, -1: 76, 0: 1, 1: 6776, 2: 326, 3: 1}
+  both within 0.25: 9821 pairs (34%), right 0.9353 {-2: 6, -1: 92, 0: 9, 1: 9186, 2: 526, 3: 2}
+-- v3own_20260701183129-w059-063:store_p4_own
+pairs 15140, mean phase of the mesh +0.00 turns, concentration 0.40; all pairs right 0.9069
+  both within 0.1: 2963 pairs (20%), right 0.9737 {1: 2885, 2: 78}
+  both within 0.15: 5174 pairs (34%), right 0.9716 {1: 5027, 2: 146, 3: 1}
+  both within 0.2: 7192 pairs (48%), right 0.9654 {0: 1, 1: 6943, 2: 247, 3: 1}
+  both within 0.25: 8893 pairs (59%), right 0.9581 {0: 8, 1: 8520, 2: 363, 3: 2}
+-- v3same_20260701183129-w059-063:store_p4_samerays
+pairs 17075, mean phase of the mesh +0.02 turns, concentration 0.37; all pairs right 0.8856
+  both within 0.1: 2909 pairs (17%), right 0.9601 {-2: 3, -1: 30, 0: 2, 1: 2793, 2: 81}
+  both within 0.15: 5320 pairs (31%), right 0.9528 {-2: 6, -1: 60, 0: 2, 1: 5069, 2: 179, 3: 4}
+  both within 0.2: 7677 pairs (45%), right 0.9422 {-2: 12, -1: 104, 0: 6, 1: 7233, 2: 316, 3: 6}
+  both within 0.25: 9657 pairs (57%), right 0.9355 {-2: 16, -1: 142, 0: 15, 1: 9034, 2: 442, 3: 8}
+mesh 20260701183143-w110-112: grid (3760, 9516), turns spanned 3.04, cell edge 5.1 voxels, sense -1.0
+mesh points 3392339
+== pub_20260701183143-w110-112: rays near mesh 197700, used 25000, pairs of consecutive hits 8667
+  turns 1: right 0.8806 of 8603, median 1.14; counts {0: 19, 1: 7576, 2: 931, 3: 62, 4: 14, 5: 1}
+  turns 2: right 0.4182 of 55, median 1.49; counts {1: 29, 2: 23, 3: 3}
+== v3own_20260701183143-w110-112: rays near mesh 90081, used 25000, pairs of consecutive hits 8368
+  turns 1: right 0.4571 of 8340, median 1.55; counts {0: 17, 1: 3812, 2: 4129, 3: 358, 4: 24}
+  turns 2: right 0.2353 of 17, median 1.33; counts {1: 10, 2: 4, 3: 2, 4: 1}
+== v3same_20260701183143-w110-112: rays near mesh 189554, used 25000, pairs of consecutive hits 5899
+  turns 1: right 0.4665 of 5867, median 1.53; counts {0: 8, 1: 2737, 2: 2859, 3: 241, 4: 17, 5: 5}
+  turns 2: right 0.3684 of 19, median 1.26; counts {1: 10, 2: 7, 3: 1, 4: 1}
+-- pub_20260701183143-w110-112:winding_inference
+pairs 8603, mean phase of the mesh -0.06 turns, concentration 0.04; all pairs right 0.8592
+  both within 0.1: 604 pairs (7%), right 0.9354 {-2: 1, -1: 13, 1: 565, 2: 24, 3: 1}
+  both within 0.15: 1157 pairs (13%), right 0.9343 {-2: 1, -1: 22, 1: 1081, 2: 52, 3: 1}
+  both within 0.2: 1909 pairs (22%), right 0.9157 {-2: 5, -1: 42, 1: 1748, 2: 105, 3: 7, 4: 2}
+  both within 0.25: 2754 pairs (32%), right 0.9060 {-3: 1, -2: 7, -1: 53, 0: 1, 1: 2495, 2: 176, 3: 19, 4: 2}
+-- v3own_20260701183143-w110-112:store_p4_own
+pairs 8340, mean phase of the mesh -0.01 turns, concentration 0.12; all pairs right 0.4571
+  both within 0.1: 573 pairs (7%), right 0.5724 {1: 328, 2: 226, 3: 18, 4: 1}
+  both within 0.15: 1183 pairs (14%), right 0.5520 {1: 653, 2: 496, 3: 33, 4: 1}
+  both within 0.2: 1908 pairs (23%), right 0.5288 {0: 1, 1: 1009, 2: 840, 3: 57, 4: 1}
+  both within 0.25: 2742 pairs (33%), right 0.5139 {0: 1, 1: 1409, 2: 1250, 3: 80, 4: 2}
+-- v3same_20260701183143-w110-112:store_p4_samerays
+pairs 5867, mean phase of the mesh +0.02 turns, concentration 0.14; all pairs right 0.4593
+  both within 0.1: 393 pairs (7%), right 0.6132 {-1: 2, 1: 241, 2: 141, 3: 8, 4: 1}
+  both within 0.15: 841 pairs (14%), right 0.5755 {-3: 1, -2: 3, -1: 2, 1: 484, 2: 330, 3: 19, 4: 2}
+  both within 0.2: 1403 pairs (24%), right 0.5481 {-3: 2, -2: 4, -1: 5, 1: 769, 2: 581, 3: 38, 4: 4}
+  both within 0.25: 2008 pairs (34%), right 0.5309 {-3: 2, -2: 7, -1: 9, 1: 1066, 2: 859, 3: 61, 4: 4}
+mesh 20260701183135-w085-088: grid (3932, 10232), turns spanned 4.06, cell edge 5.1 voxels, sense -1.0
+mesh points 3520239
+== pub_20260701183135-w085-088: rays near mesh 183194, used 15000, pairs of consecutive hits 11149
+  turns 1: right 0.9074 of 10886, median 1.04; counts {0: 106, 1: 9878, 2: 888, 3: 14}
+  turns 2: right 0.3744 of 211, median 1.42; counts {1: 129, 2: 79, 3: 3}
+  turns 3: right 0.1667 of 30, median 1.98; counts {1: 4, 2: 21, 3: 5}
+== v3own_20260701183135-w085-088: rays near mesh 73040, used 15000, pairs of consecutive hits 5401
+  turns 1: right 0.7795 of 5330, median 1.07; counts {0: 171, 1: 4155, 2: 975, 3: 29}
+  turns 2: right 0.2353 of 51, median 1.30; counts {1: 37, 2: 12, 3: 2}
+  turns 3: right 0.0000 of 8, median 1.78; counts {1: 2, 2: 6}
+-- pub_20260701183135-w085-088:winding_inference
+pairs 10886, mean phase of the mesh -0.01 turns, concentration 0.02; all pairs right 0.8928
+  both within 0.1: 683 pairs (6%), right 0.9561 {-1: 8, 1: 653, 2: 22}
+  both within 0.15: 1484 pairs (14%), right 0.9414 {-1: 24, 0: 3, 1: 1397, 2: 58, 3: 2}
+  both within 0.2: 2416 pairs (22%), right 0.9334 {-2: 3, -1: 40, 0: 7, 1: 2255, 2: 109, 3: 2}
+  both within 0.25: 3464 pairs (32%), right 0.9223 {-2: 6, -1: 56, 0: 14, 1: 3195, 2: 189, 3: 4}
+-- v3own_20260701183135-w085-088:store_p4_own
+pairs 5330, mean phase of the mesh +0.03 turns, concentration 0.18; all pairs right 0.7795
+  both within 0.1: 457 pairs (9%), right 0.8534 {0: 1, 1: 390, 2: 65, 3: 1}
+  both within 0.15: 958 pairs (18%), right 0.8403 {0: 2, 1: 805, 2: 150, 3: 1}
+  both within 0.2: 1509 pairs (28%), right 0.8403 {0: 2, 1: 1268, 2: 238, 3: 1}
+  both within 0.25: 2111 pairs (40%), right 0.8314 {0: 6, 1: 1755, 2: 348, 3: 2}
+mesh 20260701183138-w095-097: grid (3872, 8656), turns spanned 3.05, cell edge 5.1 voxels, sense -1.0
+mesh points 2992792
+== pub_20260701183138-w095-097: rays near mesh 193928, used 15000, pairs of consecutive hits 6835
+  turns 1: right 0.8723 of 6673, median 1.06; counts {0: 43, 1: 5821, 2: 780, 3: 22, 4: 6, 6: 1}
+  turns 2: right 0.2500 of 152, median 1.34; counts {1: 113, 2: 38, 3: 1}
+== v3own_20260701183138-w095-097: rays near mesh 81858, used 15000, pairs of consecutive hits 3820
+  turns 1: right 0.7054 of 3751, median 1.15; counts {0: 88, 1: 2646, 2: 973, 3: 44}
+  turns 2: right 0.2188 of 64, median 1.21; counts {1: 50, 2: 14}
+-- pub_20260701183138-w095-097:winding_inference
+pairs 6673, mean phase of the mesh -0.41 turns, concentration 0.01; all pairs right 0.8512
+  both within 0.1: 387 pairs (6%), right 0.9380 {-1: 5, 1: 363, 2: 17, 3: 1, 6: 1}
+  both within 0.15: 806 pairs (12%), right 0.9293 {-2: 1, -1: 10, 1: 749, 2: 42, 3: 3, 6: 1}
+  both within 0.2: 1329 pairs (20%), right 0.9135 {-2: 3, -1: 20, 1: 1214, 2: 87, 3: 3, 4: 1, 6: 1}
+  both within 0.25: 1958 pairs (29%), right 0.8989 {-2: 4, -1: 31, 0: 3, 1: 1760, 2: 152, 3: 6, 4: 1, 6: 1}
+-- v3own_20260701183138-w095-097:store_p4_own
+pairs 3751, mean phase of the mesh -0.01 turns, concentration 0.14; all pairs right 0.7054
+  both within 0.1: 276 pairs (7%), right 0.7826 {1: 216, 2: 58, 3: 2}
+  both within 0.15: 586 pairs (16%), right 0.7679 {1: 450, 2: 132, 3: 4}
+  both within 0.2: 949 pairs (25%), right 0.7503 {1: 712, 2: 229, 3: 8}
+  both within 0.25: 1346 pairs (36%), right 0.7377 {0: 3, 1: 993, 2: 337, 3: 13}
+mesh 20260701183140-w101-103: grid (3916, 9020), turns spanned 3.04, cell edge 5.1 voxels, sense -1.0
+mesh points 3155266
+== pub_20260701183140-w101-103: rays near mesh 196754, used 15000, pairs of consecutive hits 6529
+  turns 1: right 0.9006 of 6315, median 0.86; counts {0: 279, 1: 5687, 2: 342, 3: 7}
+  turns 2: right 0.1792 of 212, median 1.26; counts {1: 171, 2: 38, 3: 3}
+== v3own_20260701183140-w101-103: rays near mesh 85721, used 15000, pairs of consecutive hits 4637
+  turns 1: right 0.6196 of 4561, median 0.83; counts {0: 1325, 1: 2826, 2: 404, 3: 6}
+  turns 2: right 0.1343 of 67, median 1.03; counts {0: 17, 1: 41, 2: 9}
+-- pub_20260701183140-w101-103:winding_inference
+pairs 6315, mean phase of the mesh +0.09 turns, concentration 0.01; all pairs right 0.8831
+  both within 0.1: 282 pairs (4%), right 0.9645 {-1: 3, 1: 272, 2: 6, 3: 1}
+  both within 0.15: 659 pairs (10%), right 0.9545 {-1: 11, 1: 629, 2: 17, 3: 2}
+  both within 0.2: 1192 pairs (19%), right 0.9480 {-1: 21, 0: 2, 1: 1130, 2: 37, 3: 2}
+  both within 0.25: 1772 pairs (28%), right 0.9407 {-1: 29, 0: 13, 1: 1667, 2: 61, 3: 2}
+-- v3own_20260701183140-w101-103:store_p4_own
+pairs 4561, mean phase of the mesh +0.14 turns, concentration 0.17; all pairs right 0.6196
+  both within 0.1: 279 pairs (6%), right 0.8996 {0: 10, 1: 251, 2: 18}
+  both within 0.15: 702 pairs (15%), right 0.7322 {0: 130, 1: 514, 2: 58}
+  both within 0.2: 1167 pairs (26%), right 0.7044 {0: 241, 1: 822, 2: 103, 3: 1}
+  both within 0.25: 1638 pairs (36%), right 0.6825 {0: 381, 1: 1118, 2: 137, 3: 2}

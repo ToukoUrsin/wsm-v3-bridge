@@ -1,0 +1,12 @@
+== PHerc0358
+The inputs of /scratch/packs/PHerc0358/inputs-without-store.json cannot be fitted:
+  winding_inference: Required directory is not named: set winding_inference in the input manifest
+EXIT 1
+== PHerc1447
+The inputs of /scratch/packs/PHerc1447/inputs-without-store.json cannot be fitted:
+  winding_inference: Required directory is not named: set winding_inference in the input manifest
+EXIT 1
+== PHerc0125
+The inputs of /scratch/packs/PHerc0125/inputs-without-store.json cannot be fitted:
+  winding_inference: Required directory is not named: set winding_inference in the input manifest
+EXIT 1

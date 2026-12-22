@@ -1,0 +1,8 @@
+Printed by our check script during the run (tile_signs of infer_phase_tiles.py against villa stage 2; umbilicus estimate against the hand-made file)
+PHerc0332   tile signs equal to villa stage 2 (up to one global sign): 4861 of 4938 = 98.4 %
+PHerc0332   umbilicus estimate vs hand-made: 23 heights, median 25.3 voxels, 90 % 61.1, max 143.2
+PHercParis4 umbilicus estimate vs hand-made: 73 heights, median 57.6 voxels, 90 % 107.0, max 202.0
+PHerc0358   umbilicus estimate vs hand-made: 82 heights, median 109.8 voxels, 90 % 323.8, max 428.5
+PHerc1447   umbilicus estimate vs hand-made: 137 heights, median 993.6 voxels, 90 % 1797.9, max 2334.1
+winding_sense PHerc0332 {"unclear": 296, "broken": 1274, "ACW": 210, "CW": 12}
+winding_sense PHerc0358 {"broken": 1727, "unclear": 48, "ACW": 14, "CW": 3}
