@@ -14,15 +14,25 @@ written down before the runs (`results/PLAN.md`), including the one it missed.
 
 ## Fit one of the three scrolls (5 minutes once villa is built, plus the download)
 
-1. Set up villa's `spiral-fitting` (`uv sync`; it compiles C++ code, villa's READMEs list the libraries; with 4 compile jobs at once 12 GB of memory was not enough) at main adbc99aab or later.
+1. Set up villa's `spiral-fitting` at main adbc99aab or later, on Ubuntu 24.04 or newer: `bash volume-cartographer/scripts/install_build_deps.sh minimal-build`, then `uv sync` in
+   `spiral-fitting`. It compiles C++ code; with 4 compile jobs at once 12 GB of memory was not enough.
 2. Unpack `PHerc0358.tar.zst` (or 1447, 0125) from this repository's release. A pack holds the store, the outer shell, the umbilicus and the input manifest.
 3. Fetch the public normals, then start villa's default fit:
 
 ```sh
 bash tools/fetch_lasagna.sh PHerc0358 /path/to/PHerc0358    # 12 GB (PHerc1447: 18 GB), needs rclone
-cd villa/spiral-fitting
+cd /path/to/villa/spiral-fitting      # your villa checkout, not the villa/ folder of this repository
 FIT_SPIRAL_CONFIG_OVERRIDES='{"z_begin":6000,"z_end":7000}' .venv/bin/python fit_spiral.py \
   --inputs /path/to/PHerc0358/spiral-inputs.json --object-store /path/to/PHerc0358/scroll.vcobj
+```
+
+The first start compiles GPU kernels and stays at 0 iterations for 4 to 8 minutes; later starts take seconds. The default is 30,000 steps (27 minutes on an L40S).
+For a short look add `"optimizer_num_training_steps":400` to the overrides. Results go to `out/` in `spiral-fitting`. villa sizes its winding meshes by your patches and
+points, so a fit on a pack alone writes a checkpoint and no meshes. This turns the checkpoint into one flattened surface:
+
+```sh
+.venv/bin/python flatten_spiral_checkpoint.py out/.../checkpoint_fitted.ckpt surface.tifxyz \
+  --umbilicus /path/to/PHerc0358/umbilicus.json --voxel-size-um 9.362
 ```
 
 Add your own patches, fibres and winding points to `scroll.vcobj` with villa's ingest tools. A pack alone gives the fit density and relative
@@ -30,7 +40,18 @@ windings, not a finished unwrapping. `shell_outer_winding_idx` stays at villa's 
 
 ## Make a store for another scroll
 
-Copy `villa/` over a villa checkout, then in its `vesuvius` environment (with `dinovol` on PYTHONPATH):
+Copy `villa/` over a villa checkout and set up its `vesuvius` environment. `nvcc` (CUDA toolkit; 13.0 worked) must be on PATH during `uv sync`: without it villa builds its reader
+without CUDA, and the inference stops with "CUDA transform is unavailable". If that happened, repeat the sync with `--reinstall-package vc-reader`.
+
+```sh
+cp -r villa/. /path/to/villa/
+cd /path/to/villa/vesuvius
+uv sync --extra models --extra tests
+. .venv/bin/activate; export PYTHONPATH=/path/to/villa/dinovol
+python -m pytest -q src/vesuvius/neural_tracing/winding_models/atlas_surface/test_export_spiral_supervision.py   # 9 synthetic cases
+```
+
+Then, with the [model](https://huggingface.co/scrollprize/winding_surface_model_v3) and an umbilicus of the scroll:
 
 ```sh
 M=vesuvius.neural_tracing.winding_models.atlas_surface
@@ -38,11 +59,18 @@ python -m $M.infer_phase_tiles --volume s3://vesuvius-challenge-open-data/.../sc
     --ckpt winding_surface_model_v3.pt --out OUT --gpus 0,1,2,3
 python -m $M.export_spiral_supervision OUT PACK/winding_inference --umbilicus-json umbilicus.json
 python -m $M.winding_sense OUT umbilicus.json      # does the spiral turn CW or ACW?
-python tools/make_fit_pack.py PACK --name ... --sense ...   # shell, object store, manifest (spiral-fitting environment)
+
+# shell, object store and manifest; run it in this repository with the Python of spiral-fitting
+/path/to/villa/spiral-fitting/.venv/bin/python tools/make_fit_pack.py PACK --name PHerc0358 --sense ACW \
+    --volume s3://vesuvius-challenge-open-data/.../scan.zarr --volume-uuid 20250821151737 --voxel-size-um 9.362 \
+    --umbilicus umbilicus.json --lasagna-url https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/.../PHerc0358.lasagna.json
 ```
 
+The manifest expects the Lasagna files in `PACK/lasagna/`.
+
 Use a pyramid level near 9 um, and fit at that level (`fit_volume_level`). An A10G does about 3.1 tiles a second: 6 GPU hours for PHerc0358, 10 for PHerc1447, 9 for PHerc0125.
-A stopped run continues where it was, and `--part K/N` splits the tiles over machines.
+A stopped run continues where it was. `--part K/N` splits the tiles over machines: copy the parts into one folder, then run the command once more without `--part`, which writes the
+tile signs the exporter needs. `--gpus` lists the cards you have (`--gpus 0` for one). `winding_sense` needs a tall part of the scan: on 650 slices of PHerc0358 no loop could vote.
 
 ## What was measured
 
@@ -102,14 +130,14 @@ team's own scorer. The first run used only a third of the pairs (see the next se
 | within half a winding (f05) | 84.91 / 84.59 | 84.98 / 85.20 | 85.13 / 85.18 | +0.34, +0.41 |
 | held-back fibres on the wrong winding (lower is better) | 22.90 / 22.78 | 20.98 / 22.54 | 21.25 / 21.70 | -1.08, -1.37 |
 
-The team puts seed noise in such a window at about 0.8 points of f025, so this is **no gain and no loss**. That recipe already has 89,622 patches in the window,
+The team puts seed noise in such a window at about 0.8 points of f025, so this is **no gain and no loss**. We cannot rule PHerc0332 out of v3's training data either. That recipe already has 89,622 patches in the window,
 and hand-traced fibres. We have not tested what a store adds on a scroll with few annotations.
 
 ## The default fit ignores most winding pairs
 
 The fit uses a winding pair only where it trusts the outer shell, and it trusts the shell only close to a shell row. villa's published shells have a row about
 every 20 voxels. So most pairs are dropped. The log on screen does not show it; villa records the share only for wandb or `FIT_SPIRAL_METRICS_HISTORY`
-(`dense_spacing_winding_model_relative_valid_fraction`). Measured with the fit's own code at main adbc99aab (`tools/check_shell_gate.py`):
+(`dense_spacing_winding_model_relative_valid_fraction`; it also leaves out pairs that reach beyond the z window, so our PHerc0358 pack shows 92 % there). Measured with the fit's own code at main adbc99aab (`tools/check_shell_gate.py`):
 
 | shell and store | relative pairs used, default | with `shell_min_confidence` 0 |
 |---|---|---|

@@ -4,7 +4,7 @@ The fit bins the outer shell per voxel of height, trusts a bin only close to a s
 row, and ignores every winding-model pair elsewhere without saying so.  Run this in
 villa/spiral-fitting:
 
-    .venv/bin/python check_shell_gate.py SHELL_TIFXYZ WINDING_INFERENCE UMBILICUS.json Z0 Z1
+    .venv/bin/python /path/to/wsm-v3-bridge/tools/check_shell_gate.py SHELL_TIFXYZ WINDING_INFERENCE UMBILICUS.json Z0 Z1
 """
 import os
 import sys

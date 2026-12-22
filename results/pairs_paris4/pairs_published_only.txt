@@ -1,0 +1,4 @@
+published rays 1147551 crossings 22706484
+pairs 1919 collections 254
+covered by this store              published    right 1498/1588 = 0.9433  95% [0.9298, 0.9560]
+all pairs, not covered = wrong     published    right 1498/1919 = 0.7806  95% [0.7496, 0.8102]

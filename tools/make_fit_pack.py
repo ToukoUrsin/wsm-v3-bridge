@@ -6,7 +6,8 @@ spiral-inputs.json.  Run it in villa/spiral-fitting's environment.
 
     python make_fit_pack.py PACK --name PHerc0358 --volume-uuid 20250821151737 \\
         --volume s3://vesuvius-challenge-open-data/PHerc0358/volumes/....zarr \\
-        --voxel-size-um 9.362 --umbilicus umbilicus.json --sense ACW
+        --voxel-size-um 9.362 --umbilicus umbilicus.json --sense ACW \\
+        --lasagna-url https://.../PHerc0358.lasagna.json
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
