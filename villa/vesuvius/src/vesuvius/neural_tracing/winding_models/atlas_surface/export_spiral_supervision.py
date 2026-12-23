@@ -563,10 +563,12 @@ def _block_task(task):
         halo = settings.half_length + 4
         seeds = seed_grid(lo, hi, settings.seed_spacing)
         crop = None
-        if isinstance(fields, Tiles):
+        if not len(seeds):  # an edge block can be too thin to hold a lattice point
+            steps = seeds
+        elif isinstance(fields, Tiles):
             directions, ok = tile_seed_directions(fields, seeds, settings)
             seeds, steps = seeds[ok], directions[ok]
-        elif len(seeds) and (crop := fields.crop(
+        elif (crop := fields.crop(
                 np.asarray(lo) - halo, np.asarray(hi) + halo))[3].any():
             directions, ok = seed_directions(fields, seeds, crop, settings)
             seeds, steps = seeds[ok], directions[ok]

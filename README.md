@@ -48,7 +48,7 @@ cp -r villa/. /path/to/villa/
 cd /path/to/villa/vesuvius
 uv sync --extra models --extra tests
 . .venv/bin/activate; export PYTHONPATH=/path/to/villa/dinovol
-python -m pytest -q src/vesuvius/neural_tracing/winding_models/atlas_surface/test_export_spiral_supervision.py   # 9 synthetic cases
+python -m pytest -q src/vesuvius/neural_tracing/winding_models/atlas_surface/test_export_spiral_supervision.py   # 10 synthetic cases
 ```
 
 Then, with the [model](https://huggingface.co/scrollprize/winding_surface_model_v3) and an umbilicus of the scroll:
@@ -179,5 +179,5 @@ store on PHerc0332. Different here: whole scans, villa's own store format and lo
 
 ## Files
 
-`villa/` four files for villa (three modules and their tests, 9 synthetic cases with known windings) · `tools/` pack, download, scoring · `results/` plan, logs,
+`villa/` four files for villa (three modules and their tests, 10 synthetic cases with known windings) · `tools/` pack, download, scoring · `results/` plan, logs,
 per-pair answers · `THIRD_PARTY.md` sources and licences. Code: MIT. Packs: derived from the open scans, CC BY-NC 4.0.

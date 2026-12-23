@@ -54,7 +54,7 @@ def write_tiles(root, *, rng_seed=0, broken=False):
     (root / "phase_sync.json").write_text(json.dumps({**sync, "signs": signs}))
 
 
-def write_fields(root, seam=None, missing_ridges=False):
+def write_fields(root, seam=None, missing_ridges=False, box=(0, 0, 0, *SHAPE)):
     root.mkdir()
     half = tuple(v // 2 for v in SHAPE)
     grid = np.stack(np.meshgrid(*[2.0 * np.arange(v) + 0.5 for v in half],
@@ -75,7 +75,7 @@ def write_fields(root, seam=None, missing_ridges=False):
     fields = root / "fields.zarr"
     create_group(fields, attrs={
         "q_phase_downsample": 2, "volume_scale": 0, "tile_side": 192, "tile_stride": 154,
-        "bbox_zyx": [0, 0, 0, *SHAPE]}, version=2, overwrite=True)
+        "bbox_zyx": list(box)}, version=2, overwrite=True)
     for name, value in (("phase", phase), ("band", band.astype(np.uint8))):
         out = ZarrWriter.create(
             str(fields / name), shape=value.shape, chunks=(64, 64, 64),
@@ -195,6 +195,21 @@ def test_reuses_the_rays_of_another_store(tmp_path):
     assert {tuple(row) for row in a.round(3)} == {tuple(row) for row in b.round(3)}
     assert (np.load(first / "shard_0" / "crossing_t.npy").sum()
             == pytest.approx(np.load(second / "shard_0" / "crossing_t.npy").sum(), rel=1e-6))
+
+
+def test_edge_block_too_thin_for_a_seed(tmp_path):
+    # The box ends 6 voxels into a second block along x, where the lattice has no point.
+    assert not len(ES.seed_grid((0, 0, ES.BLOCK), (*SHAPE[:2], ES.BLOCK + 6), 40))
+    for phase in ("tiles", "stitched"):
+        stores = []
+        for extra in (0, 6):
+            case = tmp_path / f"{phase}{extra}"
+            case.mkdir()
+            write_fields(case / "infer", box=(0, 0, 0, *SHAPE[:2], ES.BLOCK + extra))
+            write_tiles(case / "infer")
+            stores.append(export(case, phase=phase) / "shard_0")
+        for path in stores[0].glob("*.npy"):
+            assert np.array_equal(np.load(path), np.load(stores[1] / path.name))
 
 
 def test_refuses_to_overwrite(tmp_path):
